@@ -1,0 +1,31 @@
+==========================================================================
+实机只读连通性自检（零按键：仅 attach SHM 与 TCP 连接）
+==========================================================================
+
+1) 配置口径（config/bot_config.json）
+  [OK  ] SHM 名称           LocalKVM_Frame_v1（配置文件无 capture 段，取自内置默认值）
+  [OK  ] 工作网格             1280x720（配置文件无 capture 段，取自内置默认值）
+  [OK  ] HID 网关           backend=tcp 127.0.0.1:24900（配置文件无 hid 段，取自内置默认值），无 auth_token
+  [FAIL] YOLO 权重          缺失：models/monster_yolo.onnx（vision.backend=auto）
+  [OK  ] 键位符号             single=attack，aoe=skill_1；本机只发符号键名，实际键码由游戏机侧网关映射，需在网关侧核对
+  [OK  ] 状态栏 ROI          归一化 (0.06,0.83,0.30,0.10) -> 像素 (76,597,384x72)
+  [OK  ] 小地图 ROI          (0.00,0.00,0.22,0.30) -> 像素 (0,0,281x216)
+
+2) SHM 共享内存（只读 attach）
+  [FAIL] SHM 头            未找到共享内存 'LocalKVM_Frame_v1'：写入端未启动，或名字与写入端不一致（--shm-name 可覆盖）
+
+3) 采集流（采样 1.0s）
+  [WARN] 采集流              SHM 未建立，采集检查跳过
+
+4~7) 画面相关检查
+  [WARN] 画面相关             未取到帧，ROI/定位/状态栏/视觉检查已跳过
+
+8) HID 网关（零按键）
+  [FAIL] TCP 可达           127.0.0.1:24900 连接失败：TimeoutError('timed out')；确认游戏机侧 HID 网关已启动并放行回环端口
+
+==========================================================================
+汇总：11 项 / 失败 3 / 警告 2
+  FAIL YOLO 权重：缺失：models/monster_yolo.onnx（vision.backend=auto）
+  FAIL SHM 头：未找到共享内存 'LocalKVM_Frame_v1'：写入端未启动，或名字与写入端不一致（--shm-name 可覆盖）
+  FAIL TCP 可达：127.0.0.1:24900 连接失败：TimeoutError('timed out')；确认游戏机侧 HID 网关已启动并放行回环端口
+报告：D:\新建文件夹 (2)\nnj\.workbuddy\tmp\probe_dry\report.json

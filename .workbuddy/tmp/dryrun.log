@@ -1,0 +1,70 @@
+==============================================================================
+冒险岛 KVM 双机自动化 Bot — 全链路启动（配置 → SHM/HID → 地图/定位 → 导航 → 视觉 → 战斗 → Web）
+  模式: 干跑 (dry-run)
+  配置: D:\新建文件夹 (2)\nnj\config\bot_config.json
+  地图: 100040101  工作网格: 1280x720
+  HID : tcp 127.0.0.1:24900
+==============================================================================
+预检：
+  [OK  ] 依赖 numpy                   2.5.5
+  [OK  ] 依赖 cv2                     5.1.0
+  [OK  ] 物理档位文件                     D:\新建文件夹 (2)\nnj\config\physics_profile.json
+  [OK  ] 地图根目录                      map_data/maps_json
+  [OK  ] 目标地图 ID                    100040101
+  [OK  ] 地图解析                       平台 209 / 绳索 14 / 传送门 16 / 刷怪 46 / minimap 有效
+  [WARN] 小地图画布                      导出无 canvas，将使用合成画布（source=auto）
+  [OK  ] SHM 写入端                    干跑跳过（使用合成帧源）
+  [OK  ] HID 网关                     干跑跳过（no-op sender）
+  [OK  ] 接管服务                       127.0.0.1:25031 可绑定
+  [OK  ] Web 静态资源                   D:\新建文件夹 (2)\nnj\web\static
+  [OK  ] Web 端口                     127.0.0.1:8097 可绑定
+
+装配引擎…
+[21:43:16] 已提升系统定时器精度到 1ms
+[21:43:16] 地图 100040101: 平台 209 / 绳索 14 / 传送门 16 / 刷怪点 46
+[21:43:16] 平台图: 节点 186，平台 156
+[21:43:16] OCR worker 已启动
+[21:43:16] 战斗引擎就绪: 巡逻平台 39 个，自动战斗=开
+[21:43:16] 接管服务监听 127.0.0.1:25031
+[21:43:16] 引擎已启动
+[21:43:16] Web 控制平面就绪 http://127.0.0.1:8097/
+
+Web 控制台：http://127.0.0.1:8097/
+cap= 57.0Hz main=  11 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=   2
+cap= 55.0Hz main=  49 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=   7
+cap= 57.0Hz main=  86 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  15
+cap= 57.0Hz main= 123 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  22
+cap= 57.0Hz main= 157 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  27
+cap= 53.0Hz main= 195 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  37
+cap= 58.0Hz main= 231 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  42
+cap= 57.0Hz main= 275 pos=(  -315.0,  278.0) loc=synthetic   mob= 2 hp=100.0% combat=cast    wp=0/39 cmd=  48
+cap= 55.0Hz main= 320 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  55
+cap= 55.0Hz main= 356 pos=(  -315.0,  278.0) loc=synthetic   mob= 2 hp=100.0% combat=cast    wp=0/39 cmd=  60
+cap= 57.0Hz main= 387 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  65
+cap= 57.0Hz main= 427 pos=(  -315.0,  278.0) loc=synthetic   mob= 2 hp=100.0% combat=cast    wp=0/39 cmd=  74
+cap= 58.0Hz main= 469 pos=(  -315.0,  278.0) loc=synthetic   mob= 4 hp=100.0% combat=patrol  wp=0/39 cmd=  81
+cap= 57.0Hz main= 507 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  86
+cap= 57.0Hz main= 545 pos=(  -315.0,  278.0) loc=synthetic   mob= 2 hp=100.0% combat=cast    wp=0/39 cmd=  90
+cap= 55.0Hz main= 582 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd=  98
+cap= 55.0Hz main= 617 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 104
+cap= 54.0Hz main= 651 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 109
+cap= 58.0Hz main= 690 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 114
+cap= 56.0Hz main= 726 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 118
+cap= 57.0Hz main= 760 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 126
+cap= 57.0Hz main= 796 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 131
+cap= 56.0Hz main= 830 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 136
+cap= 57.0Hz main= 863 pos=(  -315.0,  278.0) loc=synthetic   mob= 2 hp=100.0% combat=cast    wp=0/39 cmd= 141
+cap= 55.0Hz main= 898 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 145
+cap= 57.0Hz main= 934 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 150
+cap= 57.0Hz main= 972 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 154
+cap= 58.0Hz main=1008 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 160
+cap= 58.0Hz main=1056 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 167
+cap= 55.0Hz main=1096 pos=(  -315.0,  278.0) loc=synthetic   mob= 4 hp=100.0% combat=cast    wp=0/39 cmd= 175
+cap= 57.0Hz main=1132 pos=(  -315.0,  278.0) loc=synthetic   mob= 4 hp=100.0% combat=patrol  wp=0/39 cmd= 180
+cap= 56.0Hz main=1168 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 186
+cap= 53.0Hz main=1209 pos=(  -315.0,  278.0) loc=synthetic   mob= 2 hp=100.0% combat=cast    wp=0/39 cmd= 192
+cap= 56.0Hz main=1244 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 197
+cap= 56.0Hz main=1280 pos=(  -315.0,  278.0) loc=synthetic   mob= 2 hp=100.0% combat=cast    wp=0/39 cmd= 204
+cap= 56.0Hz main=1315 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 210
+cap= 55.0Hz main=1352 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 216
+cap= 57.0Hz main=1389 pos=(  -315.0,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=cast    wp=0/39 cmd= 222

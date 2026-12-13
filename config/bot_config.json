@@ -1,0 +1,155 @@
+{
+  "vision": {
+    "backend": "onnx_cpu",
+    "weights_path": "models/best.onnx",
+    "imgsz": 640,
+    "conf_thr": 0.15,
+    "iou_thr": 0.45,
+    "max_det": 100,
+    "half": false,
+    "cuda_graph": false,
+    "keep_dying": true,
+    "class_names": {
+      "0": "mob",
+      "1": "dying",
+      "2": "drop",
+      "3": "player_L",
+      "4": "player_C",
+      "5": "player_R"
+    },
+    "excluded": [
+      { "nx": 0.0, "ny": 0.0, "nw": 0.22, "nh": 0.30, "tag": "minimap" },
+      { "nx": 0.0, "ny": 0.80, "nw": 1.0, "nh": 0.20, "tag": "hud" }
+    ],
+    "pipeline": {
+      "target_fps": 30.0,
+      "cap_fps_30": true,
+      "show_box_labels": true,
+      "show_track_ids": true,
+      "keyframe_interval_s": 0.125
+    },
+    "facing": {
+      "switch_dwell_s": 0.12,
+      "min_switch_confidence": 0.35,
+      "unknown_timeout_s": 0.6
+    },
+    "allow_missing_weights": true
+  },
+  "capture": {
+    "backend": "window",
+    "shm_name": "LocalKVM_Frame_v1",
+    "work_width": 1366,
+    "work_height": 768,
+    "capture_hz": 60.0,
+    "window": {
+      "title_keywords": ["Moonlight", "MapleStory", "冒险岛怀旧服"],
+      "hwnd": null,
+      "width": 1366,
+      "height": 768,
+      "scale_mode": "stretch",
+      "grabber": "auto",
+      "client_only": true,
+      "focus_on_start": false,
+      "dpi_aware": true
+    }
+  },
+  "hid": {
+    "backend": "local",
+    "host": "127.0.0.1",
+    "port": 24900,
+    "auth_token": null,
+    "local": {
+      "driver": "auto",
+      "target_window": true,
+      "require_foreground": true,
+      "key_map": {}
+    }
+  },
+  "navigation": {
+    "map_root": "map_data/maps_json",
+    "map_id": 0,
+    "physics_path": "config/physics_profile.json",
+    "canvas_source": "auto",
+    "localization_enabled": true,
+    "minimap_roi": [0.0, 0.0, 0.22, 0.3],
+    "screen_world_scale": 1.0,
+    "player_screen_y_ratio": 0.62,
+    "map_title_enabled": true,
+    "map_autodetect": true,
+    "map_title_index": "map_data/map_title_index.json",
+    "map_title_roi": [0.0, 0.005, 0.36, 0.075],
+    "map_title_hz": 0.5,
+    "map_title_threshold": 0.55,
+    "map_title_max_seconds": 6.0,
+    "map_title_learn": true
+  },
+  "combat": {
+    "auto_combat": false,
+    "mode": "coexist",
+    "sweeps": 0,
+    "patrol_platform_ids": [],
+    "empty_grace_ms": 100,
+    "tp_settle_ms": 390,
+    "cast_lock_ms": 0,
+    "chase_lock_ttl_sec": 0.35,
+    "chase_budget_sec": 1.2,
+    "chase_abort_cooldown_sec": 0.8,
+    "chase_edge_margin_px": 12.0,
+    "aoe_min_targets": 2,
+    "aoe_search_radius": 320.0,
+    "align_tolerance_px": 6.0,
+    "arrive_tolerance_px": 18.0,
+    "pot_hp_below": 0.35,
+    "pot_mp_below": 0.2,
+    "pot_cooldown_s": 1.2,
+    "nav_blocked_skip_sec": 2.5,
+    "skills": {
+      "mode": "coexist",
+      "single": {
+        "name": "basic",
+        "key": "attack",
+        "reach_x": 120.0,
+        "behind_x": 20.0,
+        "reach_y_up": 60.0,
+        "reach_y_down": 40.0,
+        "cast_lock_ms": 320,
+        "cooldown_s": 0.0
+      },
+      "aoe": {
+        "name": "aoe_main",
+        "key": "skill_1",
+        "reach_x": 220.0,
+        "behind_x": 40.0,
+        "reach_y_up": 80.0,
+        "reach_y_down": 60.0,
+        "cast_lock_ms": 420,
+        "max_targets": 6,
+        "cooldown_s": 0.0
+      }
+    }
+  },
+  "status_bar": {
+    "roi": { "nx": 0.06, "ny": 0.83, "nw": 0.30, "nh": 0.10 },
+    "hp_band": [0.0, 0.34],
+    "mp_band": [0.34, 0.67],
+    "exp_band": [0.67, 1.0],
+    "read_hz": 10.0,
+    "samples_per_bar": 24,
+    "ocr_interval_s": 1.0,
+    "calibration_window_s": 10.0,
+    "exp_window_s": 600.0
+  },
+  "web": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "static_dir": "web/static",
+    "max_body_bytes": 65536,
+    "max_workers": 16
+  },
+  "override_server": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 24910,
+    "watchdog_ms": 30
+  }
+}

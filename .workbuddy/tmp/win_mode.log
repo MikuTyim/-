@@ -1,0 +1,67 @@
+==============================================================================
+冒险岛 KVM 双机自动化 Bot — 全链路启动（配置 → 帧源/键鼠 → 地图/定位 → 导航 → 视觉 → 战斗 → Web）
+  模式: 实机
+  配置: D:\新建文件夹 (2)\nnj\config\bot_config.json
+  地图: 100040101  帧源: window（标题关键词 ['Moonlight', 'MapleStory', '冒险岛']） -> 1366x786
+  HID : local（单机注入, driver=auto）
+==============================================================================
+预检：
+  [OK  ] 依赖 numpy                   2.5.5
+  [OK  ] 依赖 cv2                     5.1.0
+  [OK  ] 物理档位文件                     D:\新建文件夹 (2)\nnj\config\physics_profile.json
+  [OK  ] 地图根目录                      map_data/maps_json
+  [OK  ] 目标地图 ID                    100040101
+  [OK  ] 运行模式                       只读体检：跳过 YOLO 推理与自动战斗
+  [OK  ] 地图解析                       平台 209 / 绳索 14 / 传送门 16 / 刷怪 46 / minimap 有效
+  [WARN] 小地图画布                      导出无 canvas，将使用合成画布（source=auto）
+  [OK  ] YOLO 推理                    只读体检：已跳过（--readonly）
+  [OK  ] 目标窗口                       hwnd=0xB00CF6，标题='冒险岛怀旧服'，客户区 1366x768，工作网格 1366x786，抓取后端=gdi（可用 ['gdi']），前台=是
+  [OK  ] 键鼠注入                       driver=sendinput · 目标窗口=0xB00CF6 · 需前台
+  [OK  ] 接管服务                       127.0.0.1:25031 可绑定
+  [OK  ] Web 静态资源                   D:\新建文件夹 (2)\nnj\web\static
+  [OK  ] Web 端口                     127.0.0.1:8097 可绑定
+
+装配引擎…
+[22:41:33] 已提升系统定时器精度到 1ms
+[22:41:33] 窗口直采: hwnd=0xB00CF6 '冒险岛怀旧服' 客户区 1366x768 -> 工作网格 1366x786 (grabber=gdi)
+[22:41:33] OCR worker 已启动
+[22:41:33] 标题索引: 12 张地图
+[22:41:33] 地图 100040101: 平台 209 / 绳索 14 / 传送门 16 / 刷怪点 46
+[22:41:33] 平台图: 节点 186，平台 156
+[22:41:33] 本地键鼠就绪: driver=sendinput · 目标窗口=0xB00CF6 · 需前台
+[22:41:33] WARN [vision] 视觉已禁用（--no-vision / 只读体检 --readonly）
+[22:41:33] 定位就绪: 画布来源=synthesized scale=2.595
+[22:41:33] 战斗引擎就绪: 巡逻平台 39 个，自动战斗=关
+[22:41:33] 接管服务监听 127.0.0.1:25031
+[22:41:33] 引擎已启动
+[22:41:33] Web 控制平面就绪 http://127.0.0.1:8097/
+
+Web 控制台：http://127.0.0.1:8097/
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0
+cap=  0.0Hz main=   0 pos=(     0.0,    0.0) loc=synthesized mob= 0 hp=  0.0% combat=idle    wp=0/39 cmd=   0

@@ -1,0 +1,51 @@
+==============================================================================
+冒险岛 KVM 双机自动化 Bot — 全链路启动（配置 → SHM/HID → 地图/定位 → 导航 → 视觉 → 战斗 → Web）
+  模式: 干跑 (dry-run)
+  配置: D:\新建文件夹 (2)\nnj\config\bot_config.json
+  地图: 100040101  工作网格: 1280x720
+  HID : tcp 127.0.0.1:24900
+==============================================================================
+预检：
+  [OK  ] 依赖 numpy                   2.5.5
+  [OK  ] 依赖 cv2                     5.1.0
+  [OK  ] 物理档位文件                     D:\新建文件夹 (2)\nnj\config\physics_profile.json
+  [OK  ] 地图根目录                      map_data/maps_json
+  [OK  ] 目标地图 ID                    100040101
+  [OK  ] 地图解析                       平台 209 / 绳索 14 / 传送门 16 / 刷怪 46 / minimap 有效
+  [WARN] 小地图画布                      导出无 canvas，将使用合成画布（source=auto）
+  [OK  ] SHM 写入端                    干跑跳过（使用合成帧源）
+  [OK  ] HID 网关                     干跑跳过（no-op sender）
+  [OK  ] 接管服务                       127.0.0.1:25031 可绑定
+  [OK  ] Web 静态资源                   D:\新建文件夹 (2)\nnj\web\static
+  [OK  ] Web 端口                     127.0.0.1:8097 可绑定
+
+装配引擎…
+[22:15:59] 已提升系统定时器精度到 1ms
+[22:15:59] OCR worker 已启动
+[22:15:59] 标题索引: 12 张地图
+[22:15:59] 地图 100040101: 平台 209 / 绳索 14 / 传送门 16 / 刷怪点 46
+[22:15:59] 平台图: 节点 186，平台 156
+[22:15:59] 战斗引擎就绪: 巡逻平台 39 个，自动战斗=关
+[22:15:59] 接管服务监听 127.0.0.1:25031
+[22:15:59] 引擎已启动
+[22:15:59] Web 控制平面就绪 http://127.0.0.1:8097/
+
+Web 控制台：http://127.0.0.1:8097/
+cap= 58.0Hz main=  40 pos=(   -18.8,  213.6) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=1/39 cmd=  30
+cap= 57.0Hz main=  77 pos=(  -207.0, -322.0) loc=synthetic   mob= 2 hp=100.0% combat=patrol  wp=1/39 cmd=  60
+cap= 57.0Hz main= 113 pos=(  -274.4,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=2/39 cmd=  78
+cap= 58.0Hz main= 151 pos=(   -35.0, -398.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=2/39 cmd= 110
+cap= 56.0Hz main= 187 pos=(  -274.8,  278.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=3/39 cmd= 138
+cap= 57.0Hz main= 225 pos=(    25.0,  210.0) loc=synthetic   mob= 4 hp=100.0% combat=patrol  wp=3/39 cmd= 167
+cap= 56.0Hz main= 262 pos=(  -225.0, -142.0) loc=synthetic   mob= 2 hp=100.0% combat=patrol  wp=3/39 cmd= 195
+cap= 57.0Hz main= 297 pos=(   -40.0,  211.0) loc=synthetic   mob= 3 hp=100.0% combat=settle  wp=5/39 cmd= 213
+cap= 57.0Hz main= 336 pos=(   -46.5, -382.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=5/39 cmd= 246
+cap= 53.0Hz main= 379 pos=(    31.0,  212.6) loc=synthetic   mob= 1 hp=100.0% combat=patrol  wp=6/39 cmd= 268
+cap= 56.0Hz main= 416 pos=(   -28.0, -382.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=6/39 cmd= 302
+cap= 57.0Hz main= 452 pos=(   -70.5, -742.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=8/39 cmd= 322
+cap= 56.0Hz main= 490 pos=(   -45.0, -322.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=8/39 cmd= 340
+cap= 56.0Hz main= 527 pos=(   -82.7, -742.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=9/39 cmd= 360
+cap= 57.0Hz main= 562 pos=(   -45.0, -142.0) loc=synthetic   mob= 2 hp=100.0% combat=patrol  wp=9/39 cmd= 381
+cap= 57.0Hz main= 599 pos=(   -90.0, -742.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=10/39 cmd= 399
+cap= 56.0Hz main= 636 pos=(    25.0,  210.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=10/39 cmd= 420
+cap= 55.0Hz main= 671 pos=(    31.0, -322.0) loc=synthetic   mob= 3 hp=100.0% combat=patrol  wp=11/39 cmd= 436

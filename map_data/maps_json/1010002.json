@@ -1,0 +1,446 @@
+{
+  "mapId": 1010002,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map0/001010002.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "bgm": "Bgm00/FloralLife",
+    "cloud": 0,
+    "fieldLimit": 8196,
+    "forcedReturn": 999999999,
+    "hideMinimap": 0,
+    "mapDesc": "",
+    "mapMark": "Amherst",
+    "mobRate": 1.0,
+    "moveLimit": 0,
+    "returnMap": 1010000,
+    "swim": 0,
+    "town": 1,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm00/FloralLife",
+  "returnMap": 1010000,
+  "forcedReturn": 999999999,
+  "mobRate": 1.0,
+  "isTown": true,
+  "mapMark": "Amherst",
+  "miniMap": {
+    "centerX": 858,
+    "centerY": 409,
+    "width": 1536,
+    "height": 963,
+    "magnification": 4
+  },
+  "footholds": {
+    "1": {
+      "id": 1,
+      "next": 8,
+      "prev": 10,
+      "piece": 0,
+      "x1": -360,
+      "x2": -270,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "2": {
+      "id": 2,
+      "next": 3,
+      "prev": 8,
+      "piece": 0,
+      "x1": -180,
+      "x2": -90,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "3": {
+      "id": 3,
+      "next": 4,
+      "prev": 2,
+      "piece": 0,
+      "x1": -90,
+      "x2": 0,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "4": {
+      "id": 4,
+      "next": 5,
+      "prev": 3,
+      "piece": 0,
+      "x1": 0,
+      "x2": 90,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "5": {
+      "id": 5,
+      "next": 6,
+      "prev": 4,
+      "piece": 0,
+      "x1": 90,
+      "x2": 180,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "6": {
+      "id": 6,
+      "next": 7,
+      "prev": 5,
+      "piece": 0,
+      "x1": 180,
+      "x2": 270,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "7": {
+      "id": 7,
+      "next": 14,
+      "prev": 6,
+      "piece": 0,
+      "x1": 270,
+      "x2": 360,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "8": {
+      "id": 8,
+      "next": 2,
+      "prev": 1,
+      "piece": 0,
+      "x1": -270,
+      "x2": -180,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "9": {
+      "id": 9,
+      "next": 10,
+      "prev": 11,
+      "piece": 0,
+      "x1": -540,
+      "x2": -450,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "10": {
+      "id": 10,
+      "next": 1,
+      "prev": 9,
+      "piece": 0,
+      "x1": -450,
+      "x2": -360,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "11": {
+      "id": 11,
+      "next": 9,
+      "prev": 12,
+      "piece": 0,
+      "x1": -630,
+      "x2": -540,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "12": {
+      "id": 12,
+      "next": 11,
+      "prev": 16,
+      "piece": 0,
+      "x1": -720,
+      "x2": -630,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "13": {
+      "id": 13,
+      "next": 15,
+      "prev": 14,
+      "piece": 0,
+      "x1": 450,
+      "x2": 540,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "14": {
+      "id": 14,
+      "next": 13,
+      "prev": 7,
+      "piece": 0,
+      "x1": 360,
+      "x2": 450,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "15": {
+      "id": 15,
+      "next": 0,
+      "prev": 13,
+      "piece": 0,
+      "x1": 540,
+      "x2": 630,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "16": {
+      "id": 16,
+      "next": 12,
+      "prev": 0,
+      "piece": 0,
+      "x1": -810,
+      "x2": -720,
+      "y1": 275,
+      "y2": 275,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "17": {
+      "id": 17,
+      "next": 18,
+      "prev": 0,
+      "piece": 0,
+      "x1": 130,
+      "x2": -221,
+      "y1": 258,
+      "y2": 258,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "18": {
+      "id": 18,
+      "next": 19,
+      "prev": 17,
+      "piece": 0,
+      "x1": -221,
+      "x2": -221,
+      "y1": 258,
+      "y2": 246,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "19": {
+      "id": 19,
+      "next": 20,
+      "prev": 18,
+      "piece": 0,
+      "x1": -221,
+      "x2": 129,
+      "y1": 246,
+      "y2": 246,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "20": {
+      "id": 20,
+      "next": 21,
+      "prev": 19,
+      "piece": 0,
+      "x1": 129,
+      "x2": 129,
+      "y1": 246,
+      "y2": 69,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "21": {
+      "id": 21,
+      "next": 22,
+      "prev": 20,
+      "piece": 0,
+      "x1": 129,
+      "x2": -141,
+      "y1": 69,
+      "y2": 69,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "22": {
+      "id": 22,
+      "next": 0,
+      "prev": 21,
+      "piece": 0,
+      "x1": -141,
+      "x2": -141,
+      "y1": 69,
+      "y2": 152,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "23": {
+      "id": 23,
+      "next": 24,
+      "prev": 26,
+      "piece": 0,
+      "x1": -142,
+      "x2": -142,
+      "y1": -117,
+      "y2": 47,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "24": {
+      "id": 24,
+      "next": 25,
+      "prev": 23,
+      "piece": 0,
+      "x1": -142,
+      "x2": 138,
+      "y1": 47,
+      "y2": 47,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "25": {
+      "id": 25,
+      "next": 26,
+      "prev": 24,
+      "piece": 0,
+      "x1": 138,
+      "x2": 138,
+      "y1": 47,
+      "y2": -117,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "26": {
+      "id": 26,
+      "next": 23,
+      "prev": 25,
+      "piece": 0,
+      "x1": 138,
+      "x2": -142,
+      "y1": -117,
+      "y2": -117,
+      "layerId": 1,
+      "groupId": 0
+    }
+  },
+  "ladderRopes": [
+    {
+      "id": 1,
+      "x": 77,
+      "y1": 49,
+      "y2": 244,
+      "isLadder": true,
+      "page": 1,
+      "uf": 1,
+      "_raw": {
+        "l": 1,
+        "page": 1,
+        "uf": 1,
+        "x": 77,
+        "y1": 49,
+        "y2": 244
+      }
+    }
+  ],
+  "portals": [
+    {
+      "index": 0,
+      "portalName": "sp",
+      "toName": "",
+      "type": 0,
+      "toMap": 999999999,
+      "x": -329,
+      "y": 241,
+      "_raw": {
+        "pn": "sp",
+        "pt": 0,
+        "tm": 999999999,
+        "tn": "",
+        "x": -329,
+        "y": 241
+      }
+    },
+    {
+      "index": 1,
+      "portalName": "out00",
+      "toName": "in01",
+      "type": 2,
+      "toMap": 1010000,
+      "x": -167,
+      "y": 244,
+      "_raw": {
+        "pn": "out00",
+        "pt": 2,
+        "tm": 1010000,
+        "tn": "in01",
+        "x": -167,
+        "y": 244
+      }
+    },
+    {
+      "index": 2,
+      "portalName": "west00",
+      "toName": "east00",
+      "type": 2,
+      "toMap": 1010004,
+      "x": -465,
+      "y": 275,
+      "_raw": {
+        "pn": "west00",
+        "pt": 2,
+        "tm": 1010004,
+        "tn": "east00",
+        "x": -465,
+        "y": 275
+      }
+    }
+  ],
+  "npcs": [],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [
+    {
+      "index": 0,
+      "f": 0,
+      "id": "0002000",
+      "name": "",
+      "reactorTime": 90,
+      "x": -302,
+      "y": 256
+    },
+    {
+      "index": 1,
+      "f": 0,
+      "id": "0002000",
+      "name": "",
+      "reactorTime": 300,
+      "x": 17,
+      "y": 31
+    }
+  ],
+  "seats": []
+}

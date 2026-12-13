@@ -1,0 +1,47 @@
+{
+  "mapId": 910010003,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map9/910010003.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "bgm": "Bgm11/DarkMountain",
+    "cloud": 0,
+    "fieldLimit": 270972,
+    "forcedReturn": 910010300,
+    "hideMinimap": 0,
+    "limitUseShop": 1,
+    "limitUseTrunk": 1,
+    "link": "910010000",
+    "mapMark": "Quest",
+    "mobRate": 1.0,
+    "onFirstUserEnter": "moonrabbit_mapEnter",
+    "onUserEnter": "moonrabbit_mapEnter",
+    "returnMap": 910010300,
+    "swim": 0,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm11/DarkMountain",
+  "returnMap": 910010300,
+  "forcedReturn": 910010300,
+  "mobRate": 1.0,
+  "isTown": false,
+  "mapMark": "Quest",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {},
+  "ladderRopes": [],
+  "portals": [],
+  "npcs": [],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

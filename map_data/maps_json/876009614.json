@@ -1,0 +1,334 @@
+{
+  "mapId": 876009614,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map8/876009614.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "VRBottom": 300,
+    "VRLeft": -400,
+    "VRRight": 400,
+    "VRTop": -520,
+    "bgm": "Bgm02/WhenTheMorningComes",
+    "cloud": 0,
+    "fieldLimit": 4096,
+    "forcedReturn": 101020006,
+    "hideMinimap": 1,
+    "mapDesc": "",
+    "mapMark": "Ellinia",
+    "mobRate": 1.0,
+    "moveLimit": 0,
+    "returnMap": 101020006,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm02/WhenTheMorningComes",
+  "returnMap": 101020006,
+  "forcedReturn": 101020006,
+  "mobRate": 1.0,
+  "isTown": false,
+  "mapMark": "Ellinia",
+  "miniMap": {
+    "centerX": 448,
+    "centerY": 669,
+    "width": 896,
+    "height": 1016,
+    "magnification": 4
+  },
+  "footholds": {
+    "1": {
+      "id": 1,
+      "next": 2,
+      "prev": 0,
+      "piece": 0,
+      "x1": -340,
+      "x2": -340,
+      "y1": -510,
+      "y2": -259,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "2": {
+      "id": 2,
+      "next": 3,
+      "prev": 1,
+      "piece": 0,
+      "x1": -340,
+      "x2": -297,
+      "y1": -259,
+      "y2": -264,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "3": {
+      "id": 3,
+      "next": 4,
+      "prev": 2,
+      "piece": 0,
+      "x1": -297,
+      "x2": -254,
+      "y1": -264,
+      "y2": -256,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "4": {
+      "id": 4,
+      "next": 5,
+      "prev": 3,
+      "piece": 0,
+      "x1": -254,
+      "x2": -161,
+      "y1": -256,
+      "y2": -249,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "5": {
+      "id": 5,
+      "next": 6,
+      "prev": 4,
+      "piece": 0,
+      "x1": -161,
+      "x2": -66,
+      "y1": -249,
+      "y2": -245,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "6": {
+      "id": 6,
+      "next": 7,
+      "prev": 5,
+      "piece": 0,
+      "x1": -66,
+      "x2": 23,
+      "y1": -245,
+      "y2": -244,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "7": {
+      "id": 7,
+      "next": 8,
+      "prev": 6,
+      "piece": 0,
+      "x1": 23,
+      "x2": 119,
+      "y1": -244,
+      "y2": -247,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "8": {
+      "id": 8,
+      "next": 9,
+      "prev": 7,
+      "piece": 0,
+      "x1": 119,
+      "x2": 232,
+      "y1": -247,
+      "y2": -253,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "9": {
+      "id": 9,
+      "next": 10,
+      "prev": 8,
+      "piece": 0,
+      "x1": 232,
+      "x2": 289,
+      "y1": -253,
+      "y2": -260,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "10": {
+      "id": 10,
+      "next": 11,
+      "prev": 9,
+      "piece": 0,
+      "x1": 289,
+      "x2": 340,
+      "y1": -260,
+      "y2": -257,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "11": {
+      "id": 11,
+      "next": 0,
+      "prev": 10,
+      "piece": 0,
+      "x1": 340,
+      "x2": 340,
+      "y1": -257,
+      "y2": -518,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "12": {
+      "id": 12,
+      "next": 13,
+      "prev": 0,
+      "piece": 0,
+      "x1": 266,
+      "x2": 304,
+      "y1": -300,
+      "y2": -306,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "13": {
+      "id": 13,
+      "next": 0,
+      "prev": 12,
+      "piece": 0,
+      "x1": 304,
+      "x2": 338,
+      "y1": -306,
+      "y2": -302,
+      "layerId": 0,
+      "groupId": 1
+    },
+    "14": {
+      "id": 14,
+      "next": 15,
+      "prev": 0,
+      "piece": 0,
+      "x1": -340,
+      "x2": -340,
+      "y1": -254,
+      "y2": 184,
+      "layerId": 2,
+      "groupId": 0
+    },
+    "15": {
+      "id": 15,
+      "next": 16,
+      "prev": 14,
+      "piece": 0,
+      "x1": -340,
+      "x2": 339,
+      "y1": 184,
+      "y2": 184,
+      "layerId": 2,
+      "groupId": 0
+    },
+    "16": {
+      "id": 16,
+      "next": 0,
+      "prev": 15,
+      "piece": 0,
+      "x1": 339,
+      "x2": 339,
+      "y1": 184,
+      "y2": -251,
+      "layerId": 2,
+      "groupId": 0
+    }
+  },
+  "ladderRopes": [],
+  "portals": [
+    {
+      "index": 0,
+      "portalName": "sp",
+      "toName": "",
+      "type": 0,
+      "toMap": 999999999,
+      "x": 69,
+      "y": 129,
+      "_raw": {
+        "pn": "sp",
+        "pt": 0,
+        "tm": 999999999,
+        "tn": "",
+        "x": 69,
+        "y": 129
+      }
+    },
+    {
+      "index": 1,
+      "portalName": "sp",
+      "toName": "",
+      "type": 0,
+      "toMap": 999999999,
+      "x": 135,
+      "y": 131,
+      "_raw": {
+        "pn": "sp",
+        "pt": 0,
+        "tm": 999999999,
+        "tn": "",
+        "x": 135,
+        "y": 131
+      }
+    },
+    {
+      "index": 7,
+      "portalName": "sp",
+      "toName": "",
+      "type": 0,
+      "toMap": 999999999,
+      "x": 195,
+      "y": 131,
+      "_raw": {
+        "pn": "sp",
+        "pt": 0,
+        "tm": 999999999,
+        "tn": "",
+        "x": 195,
+        "y": 131
+      }
+    },
+    {
+      "index": 8,
+      "portalName": "hidelab_out",
+      "toName": "hidelab_in",
+      "type": 7,
+      "toMap": 999999999,
+      "x": 255,
+      "y": 184,
+      "_raw": {
+        "pn": "hidelab_out",
+        "pt": 7,
+        "script": "exitAdvRing69098",
+        "tm": 999999999,
+        "tn": "hidelab_in",
+        "x": 255,
+        "y": 184
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "index": 0,
+      "id": 9402757,
+      "x": -182,
+      "y": 184,
+      "footholdId": 15,
+      "walkAreaX1": -232,
+      "walkAreaX2": -132,
+      "hidden": false,
+      "flip": true,
+      "mobTime": null,
+      "_raw": {
+        "cy": 184,
+        "f": 1,
+        "fh": 15,
+        "id": "9402757",
+        "rx0": -232,
+        "rx1": -132,
+        "type": "n",
+        "x": -182,
+        "y": 184
+      }
+    }
+  ],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

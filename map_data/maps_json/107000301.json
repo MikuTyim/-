@@ -1,0 +1,216 @@
+{
+  "mapId": 107000301,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map1/107000301.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "VRBottom": 300,
+    "VRLeft": -180,
+    "VRRight": 630,
+    "VRTop": -300,
+    "bgm": "Bgm02/JungleBook",
+    "cloud": 0,
+    "fieldLimit": 4,
+    "forcedReturn": 999999999,
+    "hideMinimap": 0,
+    "mapMark": "KerningCity",
+    "mobRate": 1.0,
+    "returnMap": 103000000,
+    "swim": 0,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm02/JungleBook",
+  "returnMap": 103000000,
+  "forcedReturn": 999999999,
+  "mobRate": 1.0,
+  "isTown": false,
+  "mapMark": "KerningCity",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {
+    "1": {
+      "id": 1,
+      "next": 2,
+      "prev": 8,
+      "piece": 0,
+      "x1": 360,
+      "x2": 450,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "2": {
+      "id": 2,
+      "next": 9,
+      "prev": 1,
+      "piece": 0,
+      "x1": 450,
+      "x2": 540,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "3": {
+      "id": 3,
+      "next": 4,
+      "prev": 7,
+      "piece": 0,
+      "x1": -90,
+      "x2": 0,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "4": {
+      "id": 4,
+      "next": 5,
+      "prev": 3,
+      "piece": 0,
+      "x1": 0,
+      "x2": 90,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "5": {
+      "id": 5,
+      "next": 6,
+      "prev": 4,
+      "piece": 0,
+      "x1": 90,
+      "x2": 180,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "6": {
+      "id": 6,
+      "next": 8,
+      "prev": 5,
+      "piece": 0,
+      "x1": 180,
+      "x2": 270,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "7": {
+      "id": 7,
+      "next": 3,
+      "prev": 0,
+      "piece": 0,
+      "x1": -180,
+      "x2": -90,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "8": {
+      "id": 8,
+      "next": 1,
+      "prev": 6,
+      "piece": 0,
+      "x1": 270,
+      "x2": 360,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    },
+    "9": {
+      "id": 9,
+      "next": 0,
+      "prev": 2,
+      "piece": 0,
+      "x1": 540,
+      "x2": 630,
+      "y1": 155,
+      "y2": 155,
+      "layerId": 1,
+      "groupId": 0
+    }
+  },
+  "ladderRopes": [],
+  "portals": [
+    {
+      "index": 0,
+      "portalName": "sp",
+      "toName": "",
+      "type": 0,
+      "toMap": 999999999,
+      "x": 0,
+      "y": 0,
+      "_raw": {
+        "pn": "sp",
+        "pt": 0,
+        "tm": 999999999,
+        "tn": "",
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "index": 1,
+      "portalName": "out00",
+      "toName": "in00",
+      "type": 2,
+      "toMap": 107000300,
+      "x": -79,
+      "y": 151,
+      "_raw": {
+        "pn": "out00",
+        "pt": 2,
+        "tm": 107000300,
+        "tn": "in00",
+        "x": -79,
+        "y": 151
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "index": 0,
+      "id": 1052108,
+      "x": 274,
+      "y": 153,
+      "footholdId": 8,
+      "walkAreaX1": 224,
+      "walkAreaX2": 324,
+      "hidden": true,
+      "flip": false,
+      "mobTime": 0,
+      "_raw": {
+        "cy": 155,
+        "f": 0,
+        "fh": 8,
+        "hide": 1,
+        "id": "1052108",
+        "mobTime": 0,
+        "rx0": 224,
+        "rx1": 324,
+        "type": "n",
+        "x": 274,
+        "y": 153
+      }
+    }
+  ],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

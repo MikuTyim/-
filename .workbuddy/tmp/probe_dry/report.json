@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-12T21:50:16",
+  "items": [
+    {
+      "level": "OK  ",
+      "name": "SHM 名称",
+      "detail": "LocalKVM_Frame_v1（配置文件无 capture 段，取自内置默认值）"
+    },
+    {
+      "level": "OK  ",
+      "name": "工作网格",
+      "detail": "1280x720（配置文件无 capture 段，取自内置默认值）"
+    },
+    {
+      "level": "OK  ",
+      "name": "HID 网关",
+      "detail": "backend=tcp 127.0.0.1:24900（配置文件无 hid 段，取自内置默认值），无 auth_token"
+    },
+    {
+      "level": "FAIL",
+      "name": "YOLO 权重",
+      "detail": "缺失：models/monster_yolo.onnx（vision.backend=auto）"
+    },
+    {
+      "level": "OK  ",
+      "name": "键位符号",
+      "detail": "single=attack，aoe=skill_1；本机只发符号键名，实际键码由游戏机侧网关映射，需在网关侧核对"
+    },
+    {
+      "level": "OK  ",
+      "name": "状态栏 ROI",
+      "detail": "归一化 (0.06,0.83,0.30,0.10) -> 像素 (76,597,384x72)"
+    },
+    {
+      "level": "OK  ",
+      "name": "小地图 ROI",
+      "detail": "(0.00,0.00,0.22,0.30) -> 像素 (0,0,281x216)"
+    },
+    {
+      "level": "FAIL",
+      "name": "SHM 头",
+      "detail": "未找到共享内存 'LocalKVM_Frame_v1'：写入端未启动，或名字与写入端不一致（--shm-name 可覆盖）"
+    },
+    {
+      "level": "WARN",
+      "name": "采集流",
+      "detail": "SHM 未建立，采集检查跳过"
+    },
+    {
+      "level": "WARN",
+      "name": "画面相关",
+      "detail": "未取到帧，ROI/定位/状态栏/视觉检查已跳过"
+    },
+    {
+      "level": "FAIL",
+      "name": "TCP 可达",
+      "detail": "127.0.0.1:24900 连接失败：TimeoutError('timed out')；确认游戏机侧 HID 网关已启动并放行回环端口"
+    }
+  ],
+  "worst": "FAIL",
+  "data": {
+    "config": {
+      "shm_name": "LocalKVM_Frame_v1",
+      "work_size": [
+        1280,
+        720
+      ],
+      "hid": [
+        "127.0.0.1",
+        24900,
+        "tcp"
+      ],
+      "weights": "models/monster_yolo.onnx",
+      "weights_exists": false
+    }
+  },
+  "saved": []
+}

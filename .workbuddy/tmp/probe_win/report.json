@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-12-12T22:38:10",
+  "items": [
+    {
+      "level": "OK  ",
+      "name": "帧源后端",
+      "detail": "window（关键词 ['Moonlight', 'MapleStory', '冒险岛']，抓取 auto，1366x786）"
+    },
+    {
+      "level": "OK  ",
+      "name": "键鼠输出",
+      "detail": "backend=local driver=auto target_window=True require_foreground=True"
+    },
+    {
+      "level": "FAIL",
+      "name": "YOLO 权重",
+      "detail": "缺失：models/monster_yolo.onnx（vision.backend=auto）"
+    },
+    {
+      "level": "OK  ",
+      "name": "键位符号",
+      "detail": "single=attack，aoe=skill_1；本机只发符号键名，实际键码由游戏机侧网关映射，需在网关侧核对"
+    },
+    {
+      "level": "OK  ",
+      "name": "状态栏 ROI",
+      "detail": "归一化 (0.06,0.83,0.30,0.10) -> 像素 (81,652,409x78)"
+    },
+    {
+      "level": "OK  ",
+      "name": "小地图 ROI",
+      "detail": "(0.00,0.00,0.22,0.30) -> 像素 (0,0,300x235)"
+    },
+    {
+      "level": "OK  ",
+      "name": "SHM",
+      "detail": "capture.backend=window，本节不适用"
+    },
+    {
+      "level": "FAIL",
+      "name": "采集",
+      "detail": "窗口帧源打开失败：WindowNotFoundError(\"未找到标题含 ['Moonlight', 'MapleStory', '冒险岛'] 的窗口（可用 --window-title 指定关键词，或先用只读探针看候选）\")"
+    },
+    {
+      "level": "WARN",
+      "name": "画面相关",
+      "detail": "未取到帧，ROI/定位/状态栏/视觉检查已跳过"
+    },
+    {
+      "level": "OK  ",
+      "name": "本地键鼠",
+      "detail": "driver=sendinput · 需前台"
+    },
+    {
+      "level": "WARN",
+      "name": "前台约束",
+      "detail": "要求目标窗口在前台（否则丢弃事件）"
+    }
+  ],
+  "worst": "FAIL",
+  "data": {
+    "config": {
+      "capture_backend": "window",
+      "shm_name": "LocalKVM_Frame_v1",
+      "work_size": [
+        1366,
+        786
+      ],
+      "hid": [
+        "127.0.0.1",
+        24900,
+        "local"
+      ],
+      "weights": "models/monster_yolo.onnx",
+      "weights_exists": false
+    },
+    "hid": {
+      "ok": true,
+      "driver": "sendinput",
+      "target_hwnd": 0,
+      "require_foreground": true,
+      "foreground": true,
+      "detail": "driver=sendinput · 需前台",
+      "available_drivers": [
+        "postmessage",
+        "sendinput"
+      ]
+    }
+  },
+  "saved": []
+}

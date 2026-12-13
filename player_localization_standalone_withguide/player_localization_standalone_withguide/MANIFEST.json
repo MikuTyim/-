@@ -1,0 +1,662 @@
+{
+  "format": 1,
+  "entry": "player_localization_lab.server",
+  "modules": [
+    "player_localization_lab",
+    "player_localization_lab.auto_map",
+    "player_localization_lab.calibration",
+    "player_localization_lab.geometry",
+    "player_localization_lab.geometry_loader",
+    "player_localization_lab.locator",
+    "player_localization_lab.native_hotkeys",
+    "player_localization_lab.performance",
+    "player_localization_lab.recording",
+    "player_localization_lab.resource_setup",
+    "player_localization_lab.server",
+    "src",
+    "src.core",
+    "src.core.client_profiles",
+    "src.core.resource_setup",
+    "src.core.window",
+    "src.vision",
+    "src.vision.asset_downloader",
+    "src.vision.capture",
+    "src.vision.capture_process",
+    "src.vision.capture_worker",
+    "src.vision.feature_identity",
+    "src.vision.map_resolver",
+    "src.vision.map_title_review",
+    "src.vision.minimap_canvas",
+    "src.vision.mob_template_catalog",
+    "src.vision.monster_resource_verifier",
+    "src.vision.ocr_process",
+    "src.vision.oneocr_backend",
+    "src.vision.party_reader",
+    "src.vision.player_camera_prior",
+    "src.vision.player_localization_core",
+    "src.vision.player_localizer",
+    "src.vision.player_location_guard",
+    "src.vision.player_name_diagnostics",
+    "src.vision.player_name_identity",
+    "src.vision.split_wz_reader",
+    "src.vision.template_resolution",
+    "src.vision.tracker",
+    "src.vision.world_filter",
+    "src.vision.wz_map_reader",
+    "wzpy",
+    "wzpy.canvas",
+    "wzpy.crypto",
+    "wzpy.properties",
+    "wzpy.reader",
+    "wzpy.writer",
+    "wzpy.wz_file",
+    "wzpy.wz_image"
+  ],
+  "local_dependencies": {
+    "player_localization_lab.server": [
+      "player_localization_lab",
+      "player_localization_lab.auto_map",
+      "player_localization_lab.calibration",
+      "player_localization_lab.geometry_loader",
+      "player_localization_lab.locator",
+      "player_localization_lab.native_hotkeys",
+      "player_localization_lab.recording",
+      "player_localization_lab.resource_setup",
+      "src.core.client_profiles",
+      "src.core.window",
+      "src.vision.capture"
+    ],
+    "player_localization_lab.auto_map": [
+      "player_localization_lab",
+      "src.vision.map_resolver",
+      "src.vision.map_title_review",
+      "src.vision.ocr_process"
+    ],
+    "player_localization_lab": [],
+    "src.vision.map_title_review": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision": [
+      "src"
+    ],
+    "src": [],
+    "src.vision.ocr_process": [
+      "src",
+      "src.vision",
+      "src.vision.oneocr_backend"
+    ],
+    "src.vision.oneocr_backend": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision.map_resolver": [
+      "src",
+      "src.vision",
+      "src.vision.asset_downloader",
+      "src.vision.ocr_process"
+    ],
+    "src.vision.asset_downloader": [
+      "src",
+      "src.vision",
+      "src.vision.template_resolution",
+      "wzpy.canvas",
+      "wzpy.crypto",
+      "wzpy.wz_image"
+    ],
+    "src.vision.template_resolution": [
+      "src",
+      "src.core.client_profiles",
+      "src.vision"
+    ],
+    "src.core.client_profiles": [
+      "src",
+      "src.core"
+    ],
+    "src.core": [
+      "src"
+    ],
+    "wzpy.wz_image": [
+      "wzpy",
+      "wzpy.crypto",
+      "wzpy.properties",
+      "wzpy.reader",
+      "wzpy.wz_file"
+    ],
+    "wzpy.properties": [
+      "wzpy",
+      "wzpy.reader",
+      "wzpy.wz_image"
+    ],
+    "wzpy.reader": [
+      "wzpy",
+      "wzpy.crypto"
+    ],
+    "wzpy.crypto": [
+      "wzpy",
+      "wzpy.reader"
+    ],
+    "wzpy": [],
+    "wzpy.wz_file": [
+      "wzpy",
+      "wzpy.crypto",
+      "wzpy.reader",
+      "wzpy.writer",
+      "wzpy.wz_image"
+    ],
+    "wzpy.writer": [
+      "wzpy",
+      "wzpy.canvas",
+      "wzpy.crypto",
+      "wzpy.properties",
+      "wzpy.wz_file",
+      "wzpy.wz_image"
+    ],
+    "wzpy.canvas": [
+      "wzpy",
+      "wzpy.crypto",
+      "wzpy.properties"
+    ],
+    "player_localization_lab.geometry_loader": [
+      "player_localization_lab",
+      "player_localization_lab.geometry",
+      "src.core.client_profiles",
+      "src.vision.split_wz_reader",
+      "src.vision.wz_map_reader"
+    ],
+    "player_localization_lab.geometry": [
+      "player_localization_lab",
+      "src.vision.minimap_canvas"
+    ],
+    "src.vision.minimap_canvas": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision.split_wz_reader": [
+      "src",
+      "src.core.client_profiles",
+      "src.vision",
+      "src.vision.asset_downloader",
+      "src.vision.wz_map_reader",
+      "wzpy.canvas",
+      "wzpy.wz_file"
+    ],
+    "src.vision.wz_map_reader": [
+      "src",
+      "src.vision",
+      "wzpy.canvas",
+      "wzpy.crypto",
+      "wzpy.wz_image"
+    ],
+    "player_localization_lab.resource_setup": [
+      "player_localization_lab",
+      "src.core.resource_setup"
+    ],
+    "src.core.resource_setup": [
+      "src",
+      "src.core",
+      "src.core.resource_setup",
+      "src.vision.asset_downloader",
+      "src.vision.monster_resource_verifier",
+      "src.vision.split_wz_reader",
+      "src.vision.wz_map_reader"
+    ],
+    "src.vision.monster_resource_verifier": [
+      "src",
+      "src.vision",
+      "src.vision.mob_template_catalog"
+    ],
+    "src.vision.mob_template_catalog": [
+      "src",
+      "src.vision",
+      "src.vision.asset_downloader",
+      "src.vision.template_resolution",
+      "wzpy.canvas",
+      "wzpy.crypto",
+      "wzpy.wz_image"
+    ],
+    "src.vision.capture": [
+      "src",
+      "src.core.window",
+      "src.vision",
+      "src.vision.capture_process"
+    ],
+    "src.vision.capture_process": [
+      "src",
+      "src.vision",
+      "src.vision.capture_worker"
+    ],
+    "src.vision.capture_worker": [
+      "src",
+      "src.core.window",
+      "src.vision",
+      "src.vision.capture_process"
+    ],
+    "src.core.window": [
+      "src",
+      "src.core"
+    ],
+    "player_localization_lab.calibration": [
+      "player_localization_lab",
+      "src.core.client_profiles",
+      "src.vision.player_name_identity",
+      "src.vision.template_resolution"
+    ],
+    "src.vision.player_name_identity": [
+      "src",
+      "src.vision"
+    ],
+    "player_localization_lab.locator": [
+      "player_localization_lab",
+      "player_localization_lab.geometry",
+      "player_localization_lab.performance",
+      "src.core.client_profiles",
+      "src.vision.feature_identity",
+      "src.vision.player_camera_prior",
+      "src.vision.player_localizer",
+      "src.vision.tracker",
+      "src.vision.world_filter"
+    ],
+    "player_localization_lab.performance": [
+      "player_localization_lab",
+      "src.vision.player_localization_core"
+    ],
+    "src.vision.player_localization_core": [
+      "src",
+      "src.vision",
+      "src.vision.player_name_diagnostics"
+    ],
+    "src.vision.player_name_diagnostics": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision.feature_identity": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision.player_localizer": [
+      "src",
+      "src.vision",
+      "src.vision.feature_identity",
+      "src.vision.party_reader",
+      "src.vision.player_camera_prior",
+      "src.vision.player_localization_core",
+      "src.vision.player_location_guard",
+      "src.vision.player_name_diagnostics",
+      "src.vision.player_name_identity",
+      "src.vision.template_resolution"
+    ],
+    "src.vision.player_location_guard": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision.player_camera_prior": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision.party_reader": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision.world_filter": [
+      "src",
+      "src.vision"
+    ],
+    "src.vision.tracker": [
+      "src",
+      "src.vision",
+      "src.vision.minimap_canvas"
+    ],
+    "player_localization_lab.native_hotkeys": [
+      "player_localization_lab"
+    ],
+    "player_localization_lab.recording": [
+      "player_localization_lab"
+    ]
+  },
+  "external_modules": [
+    "Crypto",
+    "PIL",
+    "cv2",
+    "numpy",
+    "oneocr",
+    "psutil",
+    "rapidocr_onnxruntime",
+    "requests",
+    "windows_capture"
+  ],
+  "namespace_overrides": {
+    "src.vision": "src/vision/__init__.py",
+    "src": "src/__init__.py",
+    "wzpy": "wz_python_tool/wzpy/__init__.py"
+  },
+  "path_audit": {
+    "machine_specific_path_literals": [],
+    "passed": true
+  },
+  "excluded": [
+    "existing calibration/features/images",
+    "runtime config and client profiles",
+    "recordings and results",
+    "map/topology caches",
+    "game WZ/IMG assets",
+    "OneOCR DLL/model",
+    "main GUI/combat/monster programs",
+    "offline video evaluators and their datasets"
+  ],
+  "third_party_licenses": [
+    "wz_python_tool/LICENSE"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 88,
+      "sha256": "1ff7a869c071432b2708d8e55cbb800c53bbdd976c119a397acbe1e8f4083cfd"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 234,
+      "sha256": "43a9b7f53591f2dc1d0e63af79b68e69f6869a78fb3825f5fb85c26ad717ed14"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3593,
+      "sha256": "01b7922cb8d9ae7a058125f182fe1f717c2af9dc5e29d2415f5a00eb115d8f32"
+    },
+    {
+      "path": "check_install.py",
+      "bytes": 2890,
+      "sha256": "bd168e57ef49817660afd478d07c59705aa5b80acec7e3631d7410ca9b8770ca"
+    },
+    {
+      "path": "player_localization_lab/__init__.py",
+      "bytes": 75,
+      "sha256": "39ff0fc447177fd9c428a34cf516bbe98fbf0cadb8c8e1028ad31c274cd27be1"
+    },
+    {
+      "path": "player_localization_lab/auto_map.py",
+      "bytes": 11405,
+      "sha256": "a204810c84069e2df4a5a42b2b5ed01f2135665fcc65e2c78cab59287d8894b0"
+    },
+    {
+      "path": "player_localization_lab/calibration.py",
+      "bytes": 8902,
+      "sha256": "4991bd7321dd4c02e4463564c3ea538ea04877403a50b15e97e5469fdc06a23f"
+    },
+    {
+      "path": "player_localization_lab/geometry.py",
+      "bytes": 3154,
+      "sha256": "682de96beff7893bc9cf5e975763c91b3e47efb173ae768192db5e5ce83b9d46"
+    },
+    {
+      "path": "player_localization_lab/geometry_loader.py",
+      "bytes": 4924,
+      "sha256": "d74c4470f3f52f5972092376171e2bfff4b5a3df454c9f2b632d163da19cc0da"
+    },
+    {
+      "path": "player_localization_lab/locator.py",
+      "bytes": 17548,
+      "sha256": "7f48e59ed30f26b7d840bd5e6b91be1f785bd16e1ce49a9005d89284a42333fe"
+    },
+    {
+      "path": "player_localization_lab/native_hotkeys.py",
+      "bytes": 10344,
+      "sha256": "c783c463f42e60f3ad3aa82942ba4605862a3b3a8fc72fb6eadcc9a54b642e8c"
+    },
+    {
+      "path": "player_localization_lab/performance.py",
+      "bytes": 1194,
+      "sha256": "755c210b1714347d88c26bd04c0a1c519adfdab4a3c2d6aa13a4b1a846466122"
+    },
+    {
+      "path": "player_localization_lab/recording.py",
+      "bytes": 14120,
+      "sha256": "0f460a3946d4c0caa382f5be579b614371385721ff54b8e344513486997d6ac1"
+    },
+    {
+      "path": "player_localization_lab/resource_setup.py",
+      "bytes": 287,
+      "sha256": "8b4316c08c645d22042dff5a08294c32d45e265967ea13c067253a0abc63c9a1"
+    },
+    {
+      "path": "player_localization_lab/server.py",
+      "bytes": 51662,
+      "sha256": "9d7835a9a239e9671ba2c14dd5b5ebc23b55cb6d0f818ece948aa57b8957fb3a"
+    },
+    {
+      "path": "player_localization_lab/static/app.js",
+      "bytes": 23805,
+      "sha256": "9f1a5c4e9b217434f605f454f396c5b3320fe67c72618cfc6cbce3b9ca0200e2"
+    },
+    {
+      "path": "player_localization_lab/static/calibration.js",
+      "bytes": 10360,
+      "sha256": "dfcd8c22b514724f67405d12ef115ba8f5fbd2437b844e45b7fdfc5aa980d2ed"
+    },
+    {
+      "path": "player_localization_lab/static/index.html",
+      "bytes": 15072,
+      "sha256": "61701094347ba7ab24331ef55b92f51b565168578e0bd1e9db8f89555202a94f"
+    },
+    {
+      "path": "player_localization_lab/static/onboarding.js",
+      "bytes": 23779,
+      "sha256": "c9d3ec63030db11fc45b8d4ed50ef85c1e88e941d0c88b72bff15ea3f5fa5d65"
+    },
+    {
+      "path": "player_localization_lab/static/resources.js",
+      "bytes": 4558,
+      "sha256": "8210b0429cc0778d486b2d744b46f3a429444f79ce7a44d91043f69d36314fce"
+    },
+    {
+      "path": "player_localization_lab/static/style.css",
+      "bytes": 11701,
+      "sha256": "443c5021678b301191cc8d33410d898f3c62d0eed7af07872521ac217928e24c"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 271,
+      "sha256": "48ecb40af8a916426f3cb00a9f2915c6f8513267c34e22aa9c81076b3ada237b"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 56,
+      "sha256": "ae3871318dbcaefbe8c14edc6d5b1788d6f9a70382a51898ef898f439715b4ea"
+    },
+    {
+      "path": "src/core/__init__.py",
+      "bytes": 23,
+      "sha256": "00e7422c7e6299ae2577b0d8b13347b789ea943f561db24cc13472714fbbb2c0"
+    },
+    {
+      "path": "src/core/client_profiles.py",
+      "bytes": 10047,
+      "sha256": "2f5944fa9c0ec3c195dad90cb04eaf763778ca88dc2f399b24faed39c3d59cb4"
+    },
+    {
+      "path": "src/core/resource_setup.py",
+      "bytes": 11201,
+      "sha256": "abecdf0b913c2dedc72dfee627a210057ea2da5142b33f3f7159f3f3336f59d5"
+    },
+    {
+      "path": "src/core/window.py",
+      "bytes": 9603,
+      "sha256": "e929aa475776b02407c74e043499adbe118b8f66d26006dafc95b56e5d85b5f7"
+    },
+    {
+      "path": "src/vision/__init__.py",
+      "bytes": 71,
+      "sha256": "28fe6219a9940301727da8a8487f086756c1137179203ee9d925844464fc8a58"
+    },
+    {
+      "path": "src/vision/asset_downloader.py",
+      "bytes": 19167,
+      "sha256": "97cb1351e48abcdac573e6e3875318344c3f4e7b21a1e3f6a39b61ce95f54dd5"
+    },
+    {
+      "path": "src/vision/capture.py",
+      "bytes": 33402,
+      "sha256": "e4d6fadb98b545a70032e0a2c339cb4406795870a04fa03303856cce55452c0f"
+    },
+    {
+      "path": "src/vision/capture_process.py",
+      "bytes": 6211,
+      "sha256": "1f4cf3a3938f6cf07adacaa058f4b5da560f5c7e6a15309399c81a187695d100"
+    },
+    {
+      "path": "src/vision/capture_worker.py",
+      "bytes": 4185,
+      "sha256": "85129626c3c0ddcb5a64798ca09a3fa3e042dc46ab3c33c8b145990f228437a5"
+    },
+    {
+      "path": "src/vision/feature_identity.py",
+      "bytes": 32137,
+      "sha256": "59f31aa662077480fc9de06de8fb9bf133ac8483b882c96e95f7d8aff862ceeb"
+    },
+    {
+      "path": "src/vision/map_resolver.py",
+      "bytes": 66347,
+      "sha256": "c8f838685194d95c230231bee8f5f1136b7c4d5599f1599d604c11b87bd326a1"
+    },
+    {
+      "path": "src/vision/map_title_review.py",
+      "bytes": 3140,
+      "sha256": "5f3beefbbd40c70c42cb679e1379e3cc0dd8a0f6e4bac27e7e6f383a98b3f3bf"
+    },
+    {
+      "path": "src/vision/minimap_canvas.py",
+      "bytes": 7145,
+      "sha256": "a63a72d9b9e099f172000f5a0607e210fa44d4eb2d878e85f84d41648004095f"
+    },
+    {
+      "path": "src/vision/mob_template_catalog.py",
+      "bytes": 7777,
+      "sha256": "7d4fef4ab6d61bef711591779873d41d055e09a85139bdb3c92215e4d4f4a1ca"
+    },
+    {
+      "path": "src/vision/monster_resource_verifier.py",
+      "bytes": 4173,
+      "sha256": "6587365cecb1940ea25e4a9443ef9769a1f9d879176ddda466c3df5b29657aac"
+    },
+    {
+      "path": "src/vision/ocr_process.py",
+      "bytes": 8612,
+      "sha256": "3d5752a09c64d5b21bfd9c8d9135b020fc92674ce37a363f8586671e13039177"
+    },
+    {
+      "path": "src/vision/oneocr_backend.py",
+      "bytes": 4099,
+      "sha256": "239537398dadbaf4b816f8d3a27c703694ea07a0a2b8a372eef1c31ba4f32f15"
+    },
+    {
+      "path": "src/vision/party_reader.py",
+      "bytes": 3670,
+      "sha256": "54d4ad4a1735f9a018440b9b2d269d9256ae6438d088942e2ecd3e33f6b04403"
+    },
+    {
+      "path": "src/vision/player_camera_prior.py",
+      "bytes": 15122,
+      "sha256": "b7ff931042a4e4f41284762c5c2bcc0f9c2921b89e36ca8421d30a7176bac22d"
+    },
+    {
+      "path": "src/vision/player_localization_core.py",
+      "bytes": 10265,
+      "sha256": "962642e20951502122119391cd9edfee2bd4fc15a6c96c0800a94b06ebfb1826"
+    },
+    {
+      "path": "src/vision/player_localizer.py",
+      "bytes": 126161,
+      "sha256": "8161d47c2ed727cbfbc3ab185c6724417ea8b79b75d61508c75845459509cea8"
+    },
+    {
+      "path": "src/vision/player_location_guard.py",
+      "bytes": 20438,
+      "sha256": "f5071c1bb26740fa332a20dcd94fd2291bc83e00eaef00095214edfe1117b091"
+    },
+    {
+      "path": "src/vision/player_name_diagnostics.py",
+      "bytes": 1385,
+      "sha256": "bdba5755551c07c4f75ca7a59bc2ba4336968d2c08c79a6f048f65a6b27fdb37"
+    },
+    {
+      "path": "src/vision/player_name_identity.py",
+      "bytes": 11836,
+      "sha256": "690c136376f5a36fc3ecac4c7b296e6b545ef82163b69ffbd0d6bc264524aaf8"
+    },
+    {
+      "path": "src/vision/split_wz_reader.py",
+      "bytes": 11099,
+      "sha256": "0e1eaf4b23f1be2ea2f3b29e1c88ae048aae977246fdd36eb11e294503ea237b"
+    },
+    {
+      "path": "src/vision/template_resolution.py",
+      "bytes": 10172,
+      "sha256": "f759e3cf67930102ead64edb78d9cc01fc86d1b9c4eb8cbcc375b4e4a6b2d353"
+    },
+    {
+      "path": "src/vision/tracker.py",
+      "bytes": 82346,
+      "sha256": "bbcdf98306dab73f2b85b0f1a5194be5ffa4d31a7ba0857e693e7f178282bf4a"
+    },
+    {
+      "path": "src/vision/world_filter.py",
+      "bytes": 16590,
+      "sha256": "81b7a53f92eced89ecbac0cbbb2a7408d8de8d3ef9a0286c927d79941c33bd15"
+    },
+    {
+      "path": "src/vision/wz_map_reader.py",
+      "bytes": 17877,
+      "sha256": "aa17456d6aaa99b0083cfb34b028ff15a85db0afabc3d21e10b348a752d50858"
+    },
+    {
+      "path": "start.cmd",
+      "bytes": 641,
+      "sha256": "7438c0fcdf7c3cfbbb387027635d46280fbf177648e0d118b2a4a25b8767009d"
+    },
+    {
+      "path": "wz_python_tool/LICENSE",
+      "bytes": 1089,
+      "sha256": "2c30e2435ff8fc05ebc629180b06b19cc4d9fc88da69c4b17c969f80e3e9affd"
+    },
+    {
+      "path": "wz_python_tool/wzpy/__init__.py",
+      "bytes": 103,
+      "sha256": "de82d604e3cb916e4808f7430371b05165cc5fba9ad25517092a07c798b01283"
+    },
+    {
+      "path": "wz_python_tool/wzpy/canvas.py",
+      "bytes": 32301,
+      "sha256": "b18a92a848089c588b5208ce5ce13f57d3ba64d14b12f700e112d6bf8ef8033a"
+    },
+    {
+      "path": "wz_python_tool/wzpy/crypto.py",
+      "bytes": 6953,
+      "sha256": "7fd3cd54f3ac194ab2d84584b7e460baf742d5377d19115ee4def591e1970cd2"
+    },
+    {
+      "path": "wz_python_tool/wzpy/properties.py",
+      "bytes": 19987,
+      "sha256": "2c1e18b4a69707217ac0483dfeff6e8eb385f38395b65732285df5845b53d484"
+    },
+    {
+      "path": "wz_python_tool/wzpy/reader.py",
+      "bytes": 13185,
+      "sha256": "f47dbc5e328e3c45ca78b40b51ce4688f8cde8a7f87d5833ec2e09c53570f2fb"
+    },
+    {
+      "path": "wz_python_tool/wzpy/writer.py",
+      "bytes": 29442,
+      "sha256": "5c49b7eaaea5a096a61a060e1fc3d48c894c26da3a2e6aef946cce3e72fe63d0"
+    },
+    {
+      "path": "wz_python_tool/wzpy/wz_file.py",
+      "bytes": 17293,
+      "sha256": "8a5aee5cee59985c496f066de0accd06bd874f7938fb522c57213e84ff2a5e41"
+    },
+    {
+      "path": "wz_python_tool/wzpy/wz_image.py",
+      "bytes": 7436,
+      "sha256": "ba52344a5ce443485416ad749f5b5546a627456501fbbb5045746516cdbee840"
+    }
+  ]
+}

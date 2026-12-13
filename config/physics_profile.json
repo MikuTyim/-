@@ -1,0 +1,17 @@
+{
+  "gravity": 2000.0,
+  "jump_vy0": -555.0,
+  "max_fall_speed": 670.0,
+  "walk_speed": 125.0,
+  "character_speed_pct": 100.0,
+  "feet_offset": 56.0,
+  "obs_lag_sec": 0.115,
+  "teleport_dist_x": 140.0,
+  "teleport_dist_y": 120.0,
+  "down_jump_press_ms": 40,
+  "down_jump_hold_ms": 90,
+  "cliff_margin_px": 10.0,
+  "post_jump_lockout_ms": 150,
+  "settle_rest_ms": 80,
+  "jump_reach_safety": 0.9
+}

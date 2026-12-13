@@ -1,0 +1,48 @@
+{
+  "mapId": 910340323,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map9/910340323.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "bgm": "Bgm00/SleepyWood",
+    "cloud": 0,
+    "fieldLimit": 270460,
+    "fly": 0,
+    "forcedReturn": 910340000,
+    "hideMinimap": 0,
+    "limitUseShop": 1,
+    "limitUseTrunk": 1,
+    "link": "910340300",
+    "mapMark": "KerningParty",
+    "mobRate": 1.0,
+    "onFirstUserEnter": "StageMsg_together",
+    "onUserEnter": "",
+    "returnMap": 910340000,
+    "swim": 0,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm00/SleepyWood",
+  "returnMap": 910340000,
+  "forcedReturn": 910340000,
+  "mobRate": 1.0,
+  "isTown": false,
+  "mapMark": "KerningParty",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {},
+  "ladderRopes": [],
+  "portals": [],
+  "npcs": [],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

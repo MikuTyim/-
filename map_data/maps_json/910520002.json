@@ -1,0 +1,52 @@
+{
+  "mapId": 910520002,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map9/910520002.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "VRBottom": 300,
+    "VRLeft": -407,
+    "VRRight": 406,
+    "VRTop": -300,
+    "bgm": "Bgm00/FloralLife",
+    "cloud": 0,
+    "fieldLimit": 271096,
+    "fly": 0,
+    "forcedReturn": 105100100,
+    "hideMinimap": 0,
+    "link": "910520000",
+    "lvLimit": 50,
+    "mapMark": "Dungeon",
+    "mobRate": 1.0,
+    "noMapCmd": 0,
+    "onFirstUserEnter": "tristan_questMap",
+    "onUserEnter": "",
+    "returnMap": 105100100,
+    "swim": 0,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm00/FloralLife",
+  "returnMap": 105100100,
+  "forcedReturn": 105100100,
+  "mobRate": 1.0,
+  "isTown": false,
+  "mapMark": "Dungeon",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {},
+  "ladderRopes": [],
+  "portals": [],
+  "npcs": [],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

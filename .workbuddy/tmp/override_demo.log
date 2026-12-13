@@ -1,0 +1,18 @@
+start -> {'id': 1, 'ok': True, 'session_seq': 1, 'ttl_ms': 30000}
+hb -> {'id': 160, 'ok': True, 'session_seq': 1}
+hb -> {'id': 220, 'ok': True, 'session_seq': 1}
+hb -> {'id': 280, 'ok': True, 'session_seq': 1}
+hb -> {'id': 340, 'ok': True, 'session_seq': 1}
+hb -> {'id': 400, 'ok': True, 'session_seq': 1}
+hb -> {'id': 460, 'ok': True, 'session_seq': 1}
+hb -> {'id': 520, 'ok': True, 'session_seq': 1}
+hb -> {'id': 580, 'ok': True, 'session_seq': 1}
+hb -> {'id': 640, 'ok': True, 'session_seq': 1}
+hb -> {'id': 700, 'ok': True, 'session_seq': 1}
+hb -> {'id': 760, 'ok': True, 'session_seq': 1}
+hb -> {'id': 820, 'ok': True, 'session_seq': 1}
+hb -> {'id': 880, 'ok': True, 'session_seq': 1}
+hb -> {'id': 940, 'ok': True, 'session_seq': 1}
+hb -> {'id': 1000, 'ok': True, 'session_seq': 1}
+end -> {'id': 999, 'ok': True}
+moves_sent = 956

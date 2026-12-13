@@ -1,0 +1,2 @@
+# Preserve byte-identical source/manifest hashes on Windows and in git archive.
+* -text

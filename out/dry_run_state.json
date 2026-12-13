@@ -1,0 +1,77 @@
+{
+  "running": false,
+  "uptime_s": 45.08,
+  "override": {
+    "active": false,
+    "game_type": "",
+    "phase": "",
+    "started_at": 0.0
+  },
+  "capture": {
+    "fps": 0.0,
+    "paused": false,
+    "stalled": false,
+    "frame_seq": 2650,
+    "frame_age_ms": 4.1,
+    "no_frame_ticks": 0
+  },
+  "position": {
+    "wx": 256.0,
+    "wy": 698.0,
+    "vx": 0.0,
+    "detected": true,
+    "anchored": false,
+    "source": "synthetic"
+  },
+  "localization": {
+    "available": true,
+    "source": "synthetic",
+    "reason": "",
+    "canvas": [
+      0,
+      0
+    ],
+    "age_ms": 3.9
+  },
+  "vision": {
+    "enabled": true,
+    "fps": 29.6,
+    "mobs": 3,
+    "error": ""
+  },
+  "status": {
+    "hp_pct": 100.0,
+    "mp_pct": 0.0,
+    "exp_pct": 0.0,
+    "exp_per_hour": 0.0,
+    "source": "hp+mp+exp"
+  },
+  "combat": {
+    "state": "patrol",
+    "auto_combat": false,
+    "mode": "coexist",
+    "sweeps": 0,
+    "sweep_index": 12,
+    "sweeps_done": 0,
+    "waypoint": "P:171",
+    "waypoint_total": 48,
+    "cast_lock_s": 0.0,
+    "chase_cooldown_s": 0.0,
+    "nav_state": "settle",
+    "note": ""
+  },
+  "map": {
+    "id": 100040100,
+    "footholds": 280,
+    "platforms": 246,
+    "mobs": 58
+  },
+  "counters": {
+    "capture_ticks": 2650,
+    "main_ticks": 1332,
+    "cmds_executed": 614
+  },
+  "threads": {},
+  "diagnostics": [],
+  "errors": []
+}

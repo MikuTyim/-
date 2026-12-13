@@ -1,0 +1,53 @@
+{
+  "mapId": 910340229,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map9/910340229.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "VRBottom": 280,
+    "VRLeft": -1618,
+    "VRRight": -120,
+    "VRTop": -630,
+    "bgm": "Bgm02/JungleBook",
+    "cloud": 0,
+    "fieldLimit": 270460,
+    "fly": 0,
+    "forcedReturn": 910340000,
+    "hideMinimap": 0,
+    "limitUseShop": 1,
+    "limitUseTrunk": 1,
+    "link": "910340200",
+    "mapDesc": "",
+    "mapMark": "KerningParty",
+    "mobRate": 0.7999999523162842,
+    "onFirstUserEnter": "StageMsg_together",
+    "onUserEnter": "",
+    "returnMap": 910340000,
+    "swim": 0,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm02/JungleBook",
+  "returnMap": 910340000,
+  "forcedReturn": 910340000,
+  "mobRate": 0.7999999523162842,
+  "isTown": false,
+  "mapMark": "KerningParty",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {},
+  "ladderRopes": [],
+  "portals": [],
+  "npcs": [],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

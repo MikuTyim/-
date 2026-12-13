@@ -1,0 +1,50 @@
+{
+  "mapId": 910120001,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map9/910120001.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "bgm": "Bgm01/MoonlightShadow",
+    "cloud": 0,
+    "fieldLimit": 344252,
+    "fly": 0,
+    "forcedReturn": 100050000,
+    "hideMinimap": 0,
+    "link": "910120000",
+    "lvForceMove": 20,
+    "mapDesc": "",
+    "mapMark": "Ellinia",
+    "mobRate": 1.9999984502792358,
+    "moveLimit": 0,
+    "noMapCmd": 0,
+    "onFirstUserEnter": "",
+    "onUserEnter": "",
+    "returnMap": 100050000,
+    "swim": 0,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm01/MoonlightShadow",
+  "returnMap": 100050000,
+  "forcedReturn": 100050000,
+  "mobRate": 1.9999984502792358,
+  "isTown": false,
+  "mapMark": "Ellinia",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {},
+  "ladderRopes": [],
+  "portals": [],
+  "npcs": [],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

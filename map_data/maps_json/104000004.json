@@ -1,0 +1,126 @@
+{
+  "mapId": 104000004,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map1/104000004.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "VRBottom": 230,
+    "VRLeft": -390,
+    "VRRight": 390,
+    "VRTop": -359,
+    "bgm": "Bgm02/AboveTheTreetops",
+    "cloud": 0,
+    "fieldLimit": 0,
+    "fly": 0,
+    "forcedReturn": 999999999,
+    "hideMinimap": 0,
+    "mapMark": "Rith",
+    "mobRate": 1.0,
+    "noMapCmd": 0,
+    "onFirstUserEnter": "",
+    "onUserEnter": "",
+    "returnMap": 104000000,
+    "swim": 0,
+    "town": 1,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm02/AboveTheTreetops",
+  "returnMap": 104000000,
+  "forcedReturn": 999999999,
+  "mobRate": 1.0,
+  "isTown": true,
+  "mapMark": "Rith",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {
+    "1": {
+      "id": 1,
+      "next": 0,
+      "prev": 0,
+      "piece": 0,
+      "x1": -402,
+      "x2": 400,
+      "y1": 120,
+      "y2": 120,
+      "layerId": 5,
+      "groupId": 0
+    }
+  },
+  "ladderRopes": [],
+  "portals": [
+    {
+      "index": 0,
+      "portalName": "sp",
+      "toName": "",
+      "type": 0,
+      "toMap": 999999999,
+      "x": -141,
+      "y": 74,
+      "_raw": {
+        "horizontalImpact": 0,
+        "pn": "sp",
+        "pt": 0,
+        "tm": 999999999,
+        "tn": "",
+        "x": -141,
+        "y": 74
+      }
+    },
+    {
+      "index": 1,
+      "portalName": "out00",
+      "toName": "in03",
+      "type": 2,
+      "toMap": 104000000,
+      "x": -272,
+      "y": 117,
+      "_raw": {
+        "horizontalImpact": 0,
+        "pn": "out00",
+        "pt": 2,
+        "tm": 104000000,
+        "tn": "in03",
+        "x": -272,
+        "y": 117
+      }
+    }
+  ],
+  "npcs": [
+    {
+      "index": 0,
+      "id": 1002104,
+      "x": 122,
+      "y": 118,
+      "footholdId": 1,
+      "walkAreaX1": 72,
+      "walkAreaX2": 172,
+      "hidden": false,
+      "flip": false,
+      "mobTime": 0,
+      "_raw": {
+        "cy": 120,
+        "f": 0,
+        "fh": 1,
+        "hide": 0,
+        "id": "1002104",
+        "mobTime": 0,
+        "rx0": 72,
+        "rx1": 172,
+        "type": "n",
+        "x": 122,
+        "y": 118
+      }
+    }
+  ],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

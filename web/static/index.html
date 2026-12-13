@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<title>KVM 控制台</title>
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+<!-- 高优接管静态卡片：接管期间覆盖全屏，页面所有实时轮询暂停 -->
+<div id="override-card" class="override-card" hidden>
+  <div class="override-box">
+    <div class="override-glyph" aria-hidden="true">◉</div>
+    <h2>小游戏高优接管中</h2>
+    <dl>
+      <div><dt>类型</dt><dd id="ov-game">—</dd></div>
+      <div><dt>阶段</dt><dd id="ov-phase">—</dd></div>
+      <div><dt>开始</dt><dd id="ov-since" class="mono">—</dd></div>
+      <div><dt>持续</dt><dd id="ov-elapsed" class="mono">—</dd></div>
+    </dl>
+    <p class="override-note">主控已让出键鼠与画面，接管结束后自动恢复，无需刷新页面。</p>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="brand">
+    <span id="conn-dot" class="conn-dot" aria-hidden="true"></span>
+    <strong>KVM 控制台</strong>
+    <span id="map-name" class="map-name">—</span>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="视图切换">
+    <button class="tab is-active" data-tab="overview" role="tab" aria-selected="true">概览</button>
+    <button class="tab" data-tab="topology" role="tab" aria-selected="false">平台拓扑</button>
+    <button class="tab" data-tab="vision" role="tab" aria-selected="false">视觉与按键</button>
+  </nav>
+  <div class="head-meta">
+    <span id="override-badge" class="badge badge-warn" hidden>接管中</span>
+    <span id="uptime" class="mono dim">--</span>
+  </div>
+</header>
+
+<div id="banner" class="banner" hidden role="status"></div>
+
+<main>
+  <!-- ================= 概览 ================= -->
+  <section id="tab-overview" class="tab-panel is-active">
+    <div class="grid grid-overview">
+
+      <section class="card canvas-card">
+        <div class="card-head">
+          <h2>实时画面</h2>
+          <span id="frame-meta" class="mono dim">--</span>
+        </div>
+        <div class="canvas-wrap" id="canvas-wrap">
+          <img id="frame-img" alt="实时画面" />
+          <canvas id="frame-overlay"></canvas>
+          <div id="frame-empty" class="canvas-empty">等待画面…</div>
+        </div>
+        <p class="hint">画面仅在有人观看时编码（2.5s 短租约）；叠加层为世界坐标换算，需 <code>screen_world_scale</code> 标定。</p>
+      </section>
+
+      <div class="side-col">
+
+        <section class="card">
+          <div class="card-head"><h2>运行指标</h2><span id="state-meta" class="mono dim">--</span></div>
+          <div class="metrics">
+            <div class="metric"><span class="k">捕获</span><span class="v mono" id="m-capture">--</span></div>
+            <div class="metric"><span class="k">帧源</span><span class="v mono" id="m-source">--</span></div>
+            <div class="metric"><span class="k">视觉</span><span class="v mono" id="m-vision">--</span></div>
+            <div class="metric"><span class="k">坐标</span><span class="v mono" id="m-pos">--</span></div>
+            <div class="metric"><span class="k">朝向</span><span class="v mono" id="m-facing">--</span></div>
+            <div class="metric"><span class="k">目标数</span><span class="v mono" id="m-mobs">--</span></div>
+            <div class="metric"><span class="k">战斗态</span><span class="v mono" id="m-combat">--</span></div>
+            <div class="metric"><span class="k">定位</span><span class="v mono" id="m-loc">--</span></div>
+            <div class="metric"><span class="k">识别</span><span class="v mono" id="m-maptitle">--</span></div>
+            <div class="metric"><span class="k">线程</span><span class="v mono" id="m-threads">--</span></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>KVM / 狩猎控制</h2></div>
+          <div class="btn-row">
+            <button class="btn" id="btn-pause">暂停引擎</button>
+            <button class="btn" id="btn-resume">恢复</button>
+            <button class="btn btn-danger" id="btn-release">释放全部按键</button>
+            <button class="btn btn-ghost" id="btn-loc-reset">定位复位</button>
+          </div>
+          <div class="toggle-row">
+            <label class="field field-inline">
+              <input type="checkbox" id="chk-auto" /> <span>自动战斗</span>
+            </label>
+          </div>
+          <div class="field-row cols-2">
+            <label class="field">
+              <span>技能模式</span>
+              <select id="sel-mode">
+                <option value="coexist">共存</option>
+                <option value="single_only">仅单体</option>
+                <option value="aoe_only">仅群攻</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>循环轮数 (0=∞)</span>
+              <input type="number" id="num-sweeps" min="0" max="999" step="1" value="0" />
+            </label>
+          </div>
+          <p class="hint" id="combat-note">--</p>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>状态栏</h2><span id="status-source" class="mono dim">--</span></div>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-k">HP</span>
+              <div class="bar"><i id="bar-hp" class="bar-fill hp"></i></div>
+              <span class="bar-v mono" id="val-hp">--</span></div>
+            <div class="bar-row"><span class="bar-k">MP</span>
+              <div class="bar"><i id="bar-mp" class="bar-fill mp"></i></div>
+              <span class="bar-v mono" id="val-mp">--</span></div>
+            <div class="bar-row"><span class="bar-k">EXP</span>
+              <div class="bar"><i id="bar-exp" class="bar-fill exp"></i></div>
+              <span class="bar-v mono" id="val-exp">--</span></div>
+          </div>
+          <p class="hint">EXP/h <span class="mono" id="val-exph">--</span></p>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>日志</h2><span class="mono dim" id="log-count">--</span></div>
+          <pre id="logs" class="logs" aria-live="off"></pre>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 平台拓扑 ================= -->
+  <section id="tab-topology" class="tab-panel">
+    <div class="grid grid-topology">
+
+      <section class="card topo-card">
+        <div class="card-head">
+          <h2>平台拓扑</h2>
+          <div class="topo-tools">
+            <button class="btn btn-icon" data-zoom="in" title="放大">＋</button>
+            <button class="btn btn-icon" data-zoom="out" title="缩小">－</button>
+            <button class="btn btn-icon" data-zoom="reset" title="复位">⟲</button>
+            <label class="field field-inline">
+              <input type="checkbox" id="topo-show-edges" /> <span>显示边</span>
+            </label>
+          </div>
+        </div>
+        <div class="topo-wrap" id="topo-wrap">
+          <svg id="topo-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+            <g id="topo-viewport">
+              <g id="layer-footholds" class="l-foothold"></g>
+              <g id="layer-edges" class="l-edge"></g>
+              <g id="layer-ropes" class="l-rope"></g>
+              <g id="layer-portals" class="l-portal"></g>
+              <g id="layer-route" class="l-route"></g>
+              <g id="layer-targets" class="l-target"></g>
+              <g id="layer-you" class="l-you"></g>
+            </g>
+          </svg>
+          <div id="topo-empty" class="canvas-empty">等待地图数据…</div>
+        </div>
+        <div class="topo-foot">
+          <span class="mono dim" id="topo-meta">--</span>
+          <span class="hint">拖拽平移 / 滚轮缩放；YOU 点按脚底坐标上移 <code>feet_offset</code> 绘制。</span>
+        </div>
+      </section>
+
+      <div class="side-col">
+
+        <section class="card">
+          <div class="card-head"><h2>小地图（放大）</h2><span class="mono dim" id="mm-meta">--</span></div>
+          <div class="mm-wrap">
+            <img id="mm-img" alt="小地图" />
+            <div id="mm-empty" class="canvas-empty">等待小地图…</div>
+          </div>
+          <p class="hint">放大倍数 <span class="mono" id="mm-zoom">2.4×</span>；内容由本机定位裁片编码，非二次推理。</p>
+        </section>
+
+        <section class="card">
+          <div class="card-head">
+            <h2>巡逻平台</h2>
+            <div class="btn-row btn-row-tight">
+              <button class="btn btn-mini" id="btn-patrol-all">全部</button>
+              <button class="btn btn-mini" id="btn-patrol-default">默认</button>
+            </div>
+          </div>
+          <div id="patrol-list" class="patrol-list"></div>
+          <p class="hint" id="patrol-note">--</p>
+        </section>
+
+        <section class="card">
+          <div class="card-head"><h2>速度 / 传送参数</h2><span class="mono dim" id="phys-meta">--</span></div>
+          <label class="slider">
+            <span>移动速度 <b class="mono" id="val-speed">100</b>%</span>
+            <input type="range" id="rng-speed" min="50" max="200" step="5" value="100" />
+          </label>
+          <label class="slider">
+            <span>传送 X <b class="mono" id="val-tpx">140</b> px</span>
+            <input type="range" id="rng-tpx" min="40" max="500" step="10" value="140" />
+          </label>
+          <label class="slider">
+            <span>传送 Y <b class="mono" id="val-tpy">120</b> px</span>
+            <input type="range" id="rng-tpy" min="40" max="500" step="10" value="120" />
+          </label>
+          <p class="hint">改动即时作用于按键时长与可达性判定；平台图仍按构建期物理生成。</p>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 视觉与按键 ================= -->
+  <section id="tab-vision" class="tab-panel">
+    <div class="grid grid-vision">
+
+      <section class="card">
+        <div class="card-head"><h2>视觉管线</h2><span id="vision-meta" class="mono dim">--</span></div>
+        <label class="slider">
+          <span>目标帧率 <b class="mono" id="val-fps">30</b> FPS</span>
+          <input type="range" id="rng-fps" min="5" max="60" step="1" value="30" />
+        </label>
+        <label class="slider">
+          <span>关键帧步长 <b class="mono" id="val-stride">0.125</b> s</span>
+          <input type="range" id="rng-stride" min="0.04" max="0.5" step="0.005" value="0.125" />
+        </label>
+        <label class="field">
+          <span>帧率上限（cap_fps_30）</span>
+          <input type="checkbox" id="chk-cap" />
+        </label>
+        <label class="field">
+          <span>显示框标签</span>
+          <input type="checkbox" id="chk-labels" />
+        </label>
+        <label class="field">
+          <span>朝向检测</span>
+          <input type="checkbox" id="chk-facing" />
+        </label>
+        <p class="hint" id="vision-note">参数即时生效，无需重启；视觉未启用时相关命令会被拒绝。</p>
+      </section>
+
+      <section class="card">
+        <div class="card-head"><h2>按键测试</h2><span class="mono dim">经 TCP 网关下发</span></div>
+        <div class="field-row three">
+          <label class="field">
+            <span>按键</span>
+            <select id="sel-key">
+              <option value="attack">attack 普攻</option>
+              <option value="skill_1">skill_1 技能1</option>
+              <option value="skill_2">skill_2 技能2</option>
+              <option value="jump">jump 跳跃</option>
+              <option value="teleport">teleport 传送</option>
+              <option value="up">up 上</option>
+              <option value="down">down 下</option>
+              <option value="left">left 左</option>
+              <option value="right">right 右</option>
+              <option value="pickup">pickup 拾取</option>
+              <option value="hp_pot">hp_pot 血药</option>
+              <option value="mp_pot">mp_pot 蓝药</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>按住 <b class="mono" id="val-hold">60</b> ms</span>
+            <input type="range" id="rng-hold" min="20" max="500" step="10" value="60" />
+          </label>
+          <button class="btn" id="btn-key-test">发送</button>
+        </div>
+        <p class="hint" id="key-result">接管进行中时按键测试会被拒绝。</p>
+      </section>
+
+      <section class="card card-wide">
+        <div class="card-head"><h2>技能编辑与射程预览</h2><span class="mono dim">单位：世界像素</span></div>
+        <div class="skill-grid">
+          <div class="skill-form" id="form-single">
+            <h3>单体 <span class="tag">single</span></h3>
+            <label class="field"><span>键位</span><input type="text" data-slot="single" data-key="key" /></label>
+            <label class="field"><span>前向 reach_x</span><input type="number" data-slot="single" data-key="reach_x" min="0" step="5" /></label>
+            <label class="field"><span>后向 behind_x</span><input type="number" data-slot="single" data-key="behind_x" min="0" step="5" /></label>
+            <label class="field"><span>上 reach_y_up</span><input type="number" data-slot="single" data-key="reach_y_up" min="0" step="5" /></label>
+            <label class="field"><span>下 reach_y_down</span><input type="number" data-slot="single" data-key="reach_y_down" min="0" step="5" /></label>
+            <label class="field"><span>后摇 cast_lock_ms</span><input type="number" data-slot="single" data-key="cast_lock_ms" min="0" step="10" /></label>
+            <button class="btn btn-block" data-apply="single">应用单体</button>
+          </div>
+          <div class="skill-form" id="form-aoe">
+            <h3>群攻 <span class="tag">aoe</span></h3>
+            <label class="field"><span>键位</span><input type="text" data-slot="aoe" data-key="key" /></label>
+            <label class="field"><span>前向 reach_x</span><input type="number" data-slot="aoe" data-key="reach_x" min="0" step="5" /></label>
+            <label class="field"><span>后向 behind_x</span><input type="number" data-slot="aoe" data-key="behind_x" min="0" step="5" /></label>
+            <label class="field"><span>上 reach_y_up</span><input type="number" data-slot="aoe" data-key="reach_y_up" min="0" step="5" /></label>
+            <label class="field"><span>下 reach_y_down</span><input type="number" data-slot="aoe" data-key="reach_y_down" min="0" step="5" /></label>
+            <label class="field"><span>后摇 cast_lock_ms</span><input type="number" data-slot="aoe" data-key="cast_lock_ms" min="0" step="10" /></label>
+            <label class="field"><span>最大目标数</span><input type="number" data-slot="aoe" data-key="max_targets" min="1" step="1" /></label>
+            <button class="btn btn-block" data-apply="aoe">应用群攻</button>
+          </div>
+          <div class="skill-preview">
+            <svg id="reach-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" preserveAspectRatio="xMidYMid meet">
+              <g id="reach-scene">
+                <line class="axis" x1="30" y1="200" x2="410" y2="200"></line>
+                <line class="axis" x1="70" y1="20" x2="70" y2="250"></line>
+                <rect id="rv-single" class="reach single"></rect>
+                <rect id="rv-aoe" class="reach aoe"></rect>
+                <circle class="player-dot" cx="70" cy="200" r="5"></circle>
+                <text class="lbl" id="rv-single-lbl" x="80" y="196"></text>
+                <text class="lbl" id="rv-aoe-lbl" x="80" y="182"></text>
+              </g>
+            </svg>
+            <p class="hint" id="reach-note">左为角色，右侧矩形为朝右时的覆盖范围（未计平台高度差）。</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </section>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-12-12T22:40:55",
+  "items": [
+    {
+      "level": "OK  ",
+      "name": "帧源后端",
+      "detail": "window（关键词 ['Moonlight', 'MapleStory', '冒险岛']，抓取 auto，1366x786）"
+    },
+    {
+      "level": "OK  ",
+      "name": "键鼠输出",
+      "detail": "backend=local driver=auto target_window=True require_foreground=True"
+    },
+    {
+      "level": "FAIL",
+      "name": "YOLO 权重",
+      "detail": "缺失：models/monster_yolo.onnx（vision.backend=auto）"
+    },
+    {
+      "level": "OK  ",
+      "name": "键位符号",
+      "detail": "single=attack，aoe=skill_1；本机只发符号键名，实际键码由游戏机侧网关映射，需在网关侧核对"
+    },
+    {
+      "level": "OK  ",
+      "name": "状态栏 ROI",
+      "detail": "归一化 (0.06,0.83,0.30,0.10) -> 像素 (81,652,409x78)"
+    },
+    {
+      "level": "OK  ",
+      "name": "小地图 ROI",
+      "detail": "(0.00,0.00,0.22,0.30) -> 像素 (0,0,300x235)"
+    },
+    {
+      "level": "OK  ",
+      "name": "SHM",
+      "detail": "capture.backend=window，本节不适用"
+    },
+    {
+      "level": "OK  ",
+      "name": "窗口帧源",
+      "detail": "grabber=gdi，目标 1366x786"
+    },
+    {
+      "level": "OK  ",
+      "name": "采集帧率",
+      "detail": "38.1 Hz（96 帧 / 2.49s）"
+    },
+    {
+      "level": "OK  ",
+      "name": "抓取器自报",
+      "detail": "capture_fps=40.0 Hz"
+    },
+    {
+      "level": "OK  ",
+      "name": "工作网格",
+      "detail": "实际 1366x786（96 帧）；配置期望 1366x786"
+    },
+    {
+      "level": "OK  ",
+      "name": "窗口绑定",
+      "detail": "hwnd=0xB00CF6 '冒险岛怀旧服' 客户区 [1366, 768] · grabber=gdi · 前台=是 · 失败 0 次"
+    },
+    {
+      "level": "OK  ",
+      "name": "整帧裁片",
+      "detail": "D:\\新建文件夹 (2)\\nnj\\.workbuddy\\tmp\\probe_game\\full.png（1366x786）"
+    },
+    {
+      "level": "OK  ",
+      "name": "小地图裁片",
+      "detail": "301x236；看左上角是否完整包住小地图边框（多留白/切边都要调 minimap_roi）"
+    },
+    {
+      "level": "OK  ",
+      "name": "状态栏裁片",
+      "detail": "ROI 410x79，已按 hp/mp/exp 三条带切出；若条带错位，调 status_bar.hp_band/mp_band/exp_band"
+    },
+    {
+      "level": "OK  ",
+      "name": "状态栏内容",
+      "detail": "像素标准差 69.5（<2 可能是纯色/黑边，ROI 多半没对准）"
+    },
+    {
+      "level": "OK  ",
+      "name": "地图",
+      "detail": "100040101: 平台 209 / 绳索 14 / 门 16 / 刷怪 46"
+    },
+    {
+      "level": "OK  ",
+      "name": "物理档位",
+      "detail": "feet_offset=56.0 walk=125 tp=(140,120)"
+    },
+    {
+      "level": "OK  ",
+      "name": "画布",
+      "detail": "source=synthesized size=(116, 101) reason=-"
+    },
+    {
+      "level": "FAIL",
+      "name": "检测率",
+      "detail": "0/8 帧检出（连续真实帧；0 说明黄点/画布对不上）"
+    },
+    {
+      "level": "FAIL",
+      "name": "定位结果",
+      "detail": "未检出黄点：检查 minimap_roi 是否框住小地图、黄点 HSV 阈值、画布是否与实际缩略图同源"
+    },
+    {
+      "level": "OK  ",
+      "name": "读数",
+      "detail": "HP=0.0% MP=0.0% EXP=0.0% source=hp+mp+exp"
+    },
+    {
+      "level": "OK  ",
+      "name": "采样质量",
+      "detail": "polls=1 empty_rows=0（empty_rows>0 说明条带 ROI 打空）"
+    },
+    {
+      "level": "WARN",
+      "name": "HP 读数",
+      "detail": "HP=0%：满血也可能读到 0（颜色阈值/条带未对准），以 status_bar.png 目视为准"
+    },
+    {
+      "level": "FAIL",
+      "name": "权重文件",
+      "detail": "models/monster_yolo.onnx 不存在：放好 onnx 后重跑；缺失时视觉会降级关闭、战斗无目标（不阻断启动）"
+    },
+    {
+      "level": "OK  ",
+      "name": "本地键鼠",
+      "detail": "driver=sendinput · 需前台"
+    },
+    {
+      "level": "WARN",
+      "name": "前台约束",
+      "detail": "要求目标窗口在前台（否则丢弃事件）"
+    }
+  ],
+  "worst": "FAIL",
+  "data": {
+    "config": {
+      "capture_backend": "window",
+      "shm_name": "LocalKVM_Frame_v1",
+      "work_size": [
+        1366,
+        786
+      ],
+      "hid": [
+        "127.0.0.1",
+        24900,
+        "local"
+      ],
+      "weights": "models/monster_yolo.onnx",
+      "weights_exists": false
+    },
+    "window": {
+      "backend": "window",
+      "grabber": "gdi",
+      "frames": 96,
+      "failures": 0,
+      "last_error": "",
+      "scale_mode": "stretch",
+      "target": [
+        1366,
+        786
+      ],
+      "hwnd": 11537654,
+      "title": "冒险岛怀旧服",
+      "client": [
+        1366,
+        768
+      ],
+      "foreground": true
+    },
+    "frame": {
+      "fps": 38.1,
+      "size": [
+        1366,
+        786
+      ]
+    },
+    "hid": {
+      "ok": true,
+      "driver": "sendinput",
+      "target_hwnd": 0,
+      "require_foreground": true,
+      "foreground": true,
+      "detail": "driver=sendinput · 需前台",
+      "available_drivers": [
+        "postmessage",
+        "sendinput"
+      ]
+    }
+  },
+  "saved": [
+    "D:\\新建文件夹 (2)\\nnj\\.workbuddy\\tmp\\probe_game\\full.png",
+    "D:\\新建文件夹 (2)\\nnj\\.workbuddy\\tmp\\probe_game\\minimap.png",
+    "D:\\新建文件夹 (2)\\nnj\\.workbuddy\\tmp\\probe_game\\status_bar.png",
+    "D:\\新建文件夹 (2)\\nnj\\.workbuddy\\tmp\\probe_game\\status_hp.png",
+    "D:\\新建文件夹 (2)\\nnj\\.workbuddy\\tmp\\probe_game\\status_mp.png",
+    "D:\\新建文件夹 (2)\\nnj\\.workbuddy\\tmp\\probe_game\\status_exp.png"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "mapId": 910520000,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map9/910520000.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "VRBottom": 300,
+    "VRLeft": -407,
+    "VRRight": 406,
+    "VRTop": -300,
+    "bgm": "Bgm00/FloralLife",
+    "cloud": 0,
+    "fieldLimit": 271096,
+    "fly": 0,
+    "forcedReturn": 105100100,
+    "hideMinimap": 0,
+    "lvLimit": 50,
+    "mapMark": "Dungeon",
+    "mobRate": 1.0,
+    "noMapCmd": 0,
+    "onFirstUserEnter": "tristan_questMap",
+    "onUserEnter": "",
+    "returnMap": 105100100,
+    "swim": 0,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm00/FloralLife",
+  "returnMap": 105100100,
+  "forcedReturn": 105100100,
+  "mobRate": 1.0,
+  "isTown": false,
+  "mapMark": "Dungeon",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {
+    "1": {
+      "id": 1,
+      "next": 4,
+      "prev": 2,
+      "piece": 0,
+      "x1": -226,
+      "x2": -134,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    },
+    "2": {
+      "id": 2,
+      "next": 1,
+      "prev": 5,
+      "piece": 0,
+      "x1": -316,
+      "x2": -226,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    },
+    "3": {
+      "id": 3,
+      "next": 7,
+      "prev": 4,
+      "piece": 0,
+      "x1": -46,
+      "x2": 46,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    },
+    "4": {
+      "id": 4,
+      "next": 3,
+      "prev": 1,
+      "piece": 0,
+      "x1": -134,
+      "x2": -46,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    },
+    "5": {
+      "id": 5,
+      "next": 2,
+      "prev": 0,
+      "piece": 0,
+      "x1": -406,
+      "x2": -316,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    },
+    "6": {
+      "id": 6,
+      "next": 0,
+      "prev": 8,
+      "piece": 0,
+      "x1": 314,
+      "x2": 406,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    },
+    "7": {
+      "id": 7,
+      "next": 9,
+      "prev": 3,
+      "piece": 0,
+      "x1": 46,
+      "x2": 136,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    },
+    "8": {
+      "id": 8,
+      "next": 6,
+      "prev": 9,
+      "piece": 0,
+      "x1": 224,
+      "x2": 314,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    },
+    "9": {
+      "id": 9,
+      "next": 8,
+      "prev": 7,
+      "piece": 0,
+      "x1": 136,
+      "x2": 224,
+      "y1": 190,
+      "y2": 190,
+      "layerId": 4,
+      "groupId": 0
+    }
+  },
+  "ladderRopes": [],
+  "portals": [
+    {
+      "index": 0,
+      "portalName": "sp",
+      "toName": "",
+      "type": 0,
+      "toMap": 999999999,
+      "x": -246,
+      "y": 173,
+      "_raw": {
+        "pn": "sp",
+        "pt": 0,
+        "tm": 999999999,
+        "tn": "",
+        "x": -246,
+        "y": 173
+      }
+    },
+    {
+      "index": 1,
+      "portalName": "out00",
+      "toName": "st01",
+      "type": 2,
+      "toMap": 105100100,
+      "x": -343,
+      "y": 188,
+      "_raw": {
+        "pn": "out00",
+        "pt": 2,
+        "tm": 105100100,
+        "tn": "st01",
+        "x": -343,
+        "y": 188
+      }
+    }
+  ],
+  "npcs": [],
+  "mobs": [
+    {
+      "index": 0,
+      "id": 9300326,
+      "x": 247,
+      "y": 172,
+      "footholdId": 8,
+      "walkAreaX1": -386,
+      "walkAreaX2": 386,
+      "hidden": false,
+      "flip": false,
+      "mobTime": -1,
+      "_raw": {
+        "cy": 190,
+        "f": 0,
+        "fh": 8,
+        "hide": 0,
+        "id": "9300326",
+        "mobTime": -1,
+        "rx0": -386,
+        "rx1": 386,
+        "type": "m",
+        "x": 247,
+        "y": 172
+      }
+    }
+  ],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}

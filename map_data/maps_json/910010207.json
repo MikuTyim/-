@@ -1,0 +1,51 @@
+{
+  "mapId": 910010207,
+  "source": {
+    "bundle": "json_573635e18aaf09bb1af0a8f165b71c75.bundle",
+    "containerPath": "Assets/WzAssets/Json/Map/Map/Map9/910010207.wzjson",
+    "format": "MapleStory Classic WZJS v5"
+  },
+  "mapInfo": {
+    "VRBottom": 438,
+    "VRLeft": -358,
+    "VRRight": 1706,
+    "VRTop": -1396,
+    "bgm": "Bgm00/FloralLife",
+    "cloud": 0,
+    "fieldLimit": 270968,
+    "forcedReturn": 910010400,
+    "hideMinimap": 0,
+    "limitUseShop": 1,
+    "limitUseTrunk": 1,
+    "link": "910010200",
+    "mapDesc": "",
+    "mapMark": "Quest",
+    "mobRate": 1.2999982833862305,
+    "moveLimit": 0,
+    "returnMap": 910010400,
+    "swim": 0,
+    "town": 0,
+    "version": 10
+  },
+  "backgroundMusic": "Bgm00/FloralLife",
+  "returnMap": 910010400,
+  "forcedReturn": 910010400,
+  "mobRate": 1.2999982833862305,
+  "isTown": false,
+  "mapMark": "Quest",
+  "miniMap": {
+    "centerX": null,
+    "centerY": null,
+    "width": null,
+    "height": null,
+    "magnification": null
+  },
+  "footholds": {},
+  "ladderRopes": [],
+  "portals": [],
+  "npcs": [],
+  "mobs": [],
+  "otherLife": [],
+  "reactors": [],
+  "seats": []
+}
